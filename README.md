@@ -3,7 +3,7 @@
 # Hola, soy Felipe Acuña 👋
 
 **Desarrollador Full-Stack · Estudiante de Ingeniería en Informática (Duoc UC)**  
-📍 Santiago, Chile · Buscando **práctica profesional** o rol **Junior Full-Stack**
+📍 Santiago, Chile · Buscando **
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-portafolio--felipe--acuna.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portafolio-felipe-acuna.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe%20Acu%C3%B1a-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/)
