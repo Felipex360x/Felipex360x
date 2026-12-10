@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="145" viewBox="0 0 880 145" fill="none" role="img" aria-labelledby="footer-title footer-desc">
   <title id="footer-title">Felipe Acuña — Contacto y disponibilidad Full-Stack</title>
-  <desc id="footer-desc">Tarjeta editorial de cierre: ¿Buscas practicante o Junior Full-Stack? Disponible en modalidad presencial, híbrida o remota. Enlaces a Portafolio, LinkedIn y Correo.</desc>
+  <desc id="footer-desc">Tarjeta editorial de cierre: ¿Tienes un proyecto o idea en mente? Enlaces a Portafolio, LinkedIn y Correo.</desc>
 
   <defs>
     <clipPath id="card-clip">
@@ -125,8 +125,8 @@
     </g>
 
     <!-- Editorial CTA copy -->
-    <text x="36" y="48" class="sans headline">¿Buscas practicante o Junior Full-Stack?</text>
-    <text x="36" y="74" class="sans subtitle">Disponible en modalidad presencial, híbrida o remota. Hablemos sobre tu equipo o proyecto.</text>
+    <text x="36" y="48" class="sans headline">¿Tienes un proyecto o idea en mente?</text>
+    <text x="36" y="74" class="sans subtitle">Escríbeme para conversar sobre desarrollo Full-Stack, arquitectura o demos.</text>
 
     <!-- Bottom hairline divider -->
     <line x1="36" y1="102" x2="844" y2="102" stroke="url(#hairline-rule)" stroke-width="1"/>

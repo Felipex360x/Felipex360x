@@ -91,11 +91,41 @@ Estado general, avance por proyecto y roadmap técnico en curso.
 
 </div>
 
-## Stack y Certificaciones
+## Tecnologías y Herramientas
+
+### Backend y Bases de Datos
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,python,nodejs,postgres,mysql,supabase&theme=dark" alt="Backend y Bases de Datos" />
+  </a>
+</p>
+
+### Frontend y Móvil
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,kotlin&theme=dark" alt="Frontend y Móvil" />
+  </a>
+</p>
+
+### Infraestructura, Cloud y Herramientas
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,docker,git,githubactions,cloudflare,vercel,maven,vite&theme=dark" alt="Infraestructura, Cloud y Herramientas" />
+  </a>
+</p>
 
 <div align="center">
 
-![Stack Principal](assets/stack-matrix.svg)
+![](assets/divider.svg)
+
+</div>
+
+## Certificaciones e Insignias
+
+<div align="center">
 
 ![Certificaciones e Insignias](assets/certifications.svg)
 

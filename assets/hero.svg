@@ -314,15 +314,15 @@
     <text x="36" y="228" class="font-mono" font-size="10" font-weight="500" letter-spacing="0.65" fill="#71717A">JAVA · SPRING BOOT · NEXT.JS · TYPESCRIPT · PYTHON · LINUX</text>
 
     <!-- =================================================================== -->
-    <!-- BOTTOM-RIGHT: CRISP AVAILABILITY STATUS PILL                        -->
+    <!-- BOTTOM-RIGHT: STATUS TELEMETRY PILL                                 -->
     <!-- =================================================================== -->
     <g id="status-pill">
-      <rect x="544" y="210" width="300" height="28" rx="14" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.3" stroke-width="1"/>
+      <rect x="612" y="210" width="232" height="28" rx="14" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.3" stroke-width="1"/>
       <!-- Breathing emerald pulse dot -->
-      <circle cx="561" cy="224" r="3.5" fill="#34D17C" class="pulse-ring"/>
-      <circle cx="561" cy="224" r="3.5" fill="#34D17C" class="pulse-dot"/>
+      <circle cx="629" cy="224" r="3.5" fill="#34D17C" class="pulse-ring"/>
+      <circle cx="629" cy="224" r="3.5" fill="#34D17C" class="pulse-dot"/>
       <!-- Symmetric mono status text -->
-      <text x="703" y="227.5" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="500" fill="#34D17C">Disponible · Práctica / Junior Full-Stack</text>
+      <text x="736" y="227.5" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="500" fill="#34D17C">Construyendo sistemas · 2026</text>
     </g>
   </g>
 
