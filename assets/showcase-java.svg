@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="Proyectos destacados Java y Spring Boot: Agendamiento de Citas y Arriendo de Cabañas">
+  <title>Proyectos Java y Spring Boot — Agendamiento de Citas y Arriendo de Cabañas</title>
+  <defs>
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.38; }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 24; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes softGlow {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes rangeFill {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      .anim-dot {
+        animation: pulseDot 3.8s ease-in-out infinite;
+      }
+      .anim-dash {
+        stroke-dasharray: 3 3;
+        animation: dashFlow 14s linear infinite;
+      }
+      .anim-glow {
+        animation: softGlow 6s ease-in-out infinite;
+      }
+      .anim-range {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: rangeFill 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .anim-dot, .anim-dash, .anim-glow, .anim-range {
+          animation: none;
+        }
+      }
+    </style>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#0E0E11"/>
+    </linearGradient>
+
+    <radialGradient id="emeraldWash" cx="78%" cy="18%" r="65%">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.12"/>
+      <stop offset="45%" stop-color="#34D17C" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#34D17C" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="topEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E2E35" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#242429" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#242429" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="dividerLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E2E35"/>
+      <stop offset="55%" stop-color="#242429"/>
+      <stop offset="100%" stop-color="#242429" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="cardClipLeft">
+      <rect x="0.5" y="0.5" width="431" height="229" rx="14"/>
+    </clipPath>
+
+    <clipPath id="cardClipRight">
+      <rect x="0.5" y="0.5" width="431" height="229" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- ==================== LEFT CARD: AGENDAMIENTO DE CITAS ==================== -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="431" height="229" rx="14" fill="url(#cardBg)" stroke="#242429" stroke-width="1"/>
+    <g clip-path="url(#cardClipLeft)">
+      <rect x="0" y="0" width="432" height="230" fill="url(#emeraldWash)"/>
+      <line x1="18" y1="1" x2="360" y2="1" stroke="url(#topEdge)" stroke-width="1"/>
+    </g>
+
+    <!-- Status Pill: PÚBLICO · 100% -->
+    <g transform="translate(20, 20)">
+      <rect x="0" y="0" width="118" height="22" rx="11" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="12" cy="11" r="3" fill="#34D17C" class="anim-dot"/>
+      <text x="21" y="14.5" class="mono" font-size="9.5" font-weight="600" fill="#34D17C" letter-spacing="0.4">PÚBLICO · 100%</text>
+    </g>
+
+    <!-- Text Content (strictly x=20..264) -->
+    <text x="20" y="74" class="sans" font-size="17.5" font-weight="600" fill="#F4F4F6" letter-spacing="-0.2">Agendamiento de Citas</text>
+    <text x="20" y="94" class="sans" font-size="11.5" font-weight="500" fill="#71717A">Proyecto de título · Duoc UC</text>
+
+    <text x="20" y="122" class="sans" font-size="10.8" fill="#A1A1AA">API REST Spring Boot + React + MySQL en Docker</text>
+    <text x="20" y="139" class="sans" font-size="10.8" fill="#A1A1AA">con cuentas, pagos y correos automáticos.</text>
+
+    <!-- Right Blueprint Illustration: Minimalist Calendar + Confirmed 15:30 Slot -->
+    <g>
+      <rect x="276" y="18" width="138" height="138" rx="10" fill="#09090B" fill-opacity="0.72" stroke="#242429" stroke-width="1"/>
+      <!-- Corner Blueprint Ticks -->
+      <path d="M 282 26 L 282 22 L 286 22" fill="none" stroke="#2E2E35" stroke-width="1"/>
+      <path d="M 404 22 L 408 22 L 408 26" fill="none" stroke="#2E2E35" stroke-width="1"/>
+      <path d="M 282 146 L 282 150 L 286 150" fill="none" stroke="#2E2E35" stroke-width="1"/>
+      <path d="M 404 150 L 408 150 L 408 146" fill="none" stroke="#2E2E35" stroke-width="1"/>
+
+      <!-- Calendar Frame -->
+      <rect x="288" y="30" width="114" height="80" rx="7" fill="#0E0E11" stroke="#2E2E35" stroke-width="1"/>
+      <!-- Calendar Pins -->
+      <line x1="312" y1="27" x2="312" y2="33" stroke="#71717A" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="378" y1="27" x2="378" y2="33" stroke="#71717A" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Calendar Header -->
+      <line x1="288" y1="46" x2="402" y2="46" stroke="#242429" stroke-width="1"/>
+      <text x="296" y="40.5" class="mono" font-size="7.5" fill="#71717A" letter-spacing="0.6">AGENDA</text>
+      <circle cx="381" cy="38" r="1.5" fill="#2E2E35"/>
+      <circle cx="387" cy="38" r="1.5" fill="#2E2E35"/>
+      <circle cx="393" cy="38" r="1.5" fill="#34D17C" class="anim-dot"/>
+
+      <!-- Calendar 4x3 Slot Grid -->
+      <!-- Row 1 -->
+      <rect x="296" y="53" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+      <rect x="322" y="53" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+      <rect x="348" y="53" width="21" height="13" rx="3" fill="#141418" stroke="#2E2E35" stroke-width="0.9"/>
+      <rect x="374" y="53" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+
+      <!-- Row 2 (Slot 3 Highlighted in Emerald) -->
+      <rect x="296" y="71" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+      <rect x="322" y="71" width="21" height="13" rx="3" fill="#141418" stroke="#2E2E35" stroke-width="0.9"/>
+      <rect x="348" y="71" width="21" height="13" rx="3" fill="rgba(52,209,124,0.18)" stroke="#34D17C" stroke-width="1.2" class="anim-glow"/>
+      <path d="M 355 77.6 L 357.5 80 L 362.2 75" fill="none" stroke="#34D17C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="374" y="71" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+
+      <!-- Row 3 -->
+      <rect x="296" y="89" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+      <rect x="322" y="89" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+      <rect x="348" y="89" width="21" height="13" rx="3" fill="#141418" stroke="#242429" stroke-width="0.9"/>
+      <rect x="374" y="89" width="21" height="13" rx="3" fill="#141418" stroke="#2E2E35" stroke-width="0.9"/>
+
+      <!-- Animated Telemetry Connector -->
+      <line x1="358.5" y1="84" x2="358.5" y2="122" stroke="#34D17C" stroke-opacity="0.55" stroke-width="1" class="anim-dash"/>
+
+      <!-- Confirmed Slot Pill: 15:30 -->
+      <rect x="288" y="122" width="114" height="24" rx="6" fill="rgba(52,209,124,0.10)" stroke="#34D17C" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="303" cy="134" r="6" fill="rgba(52,209,124,0.20)" stroke="#34D17C" stroke-width="1"/>
+      <path d="M 300.2 134.1 L 302.2 136.1 L 306 132.1" fill="none" stroke="#34D17C" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="316" y="137.5" class="mono" font-size="10.5" font-weight="600" fill="#34D17C">15:30</text>
+      <text x="357" y="137.2" class="mono" font-size="8.5" fill="#A1A1AA">· OK</text>
+    </g>
+
+    <!-- Subtle Hairline Divider -->
+    <line x1="20" y1="168" x2="414" y2="168" stroke="url(#dividerLine)" stroke-width="1"/>
+
+    <!-- Bottom Tech Tags -->
+    <g transform="translate(20, 182)">
+      <rect x="0" y="0" width="44" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="22" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">Java</text>
+
+      <rect x="51" y="0" width="84" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="93" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">Spring Boot</text>
+
+      <rect x="142" y="0" width="48" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="166" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">React</text>
+
+      <rect x="197" y="0" width="48" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="221" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">MySQL</text>
+
+      <rect x="252" y="0" width="54" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="279" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">Docker</text>
+    </g>
+  </g>
+
+  <!-- ==================== RIGHT CARD: ARRIENDO DE CABAÑAS ==================== -->
+  <g transform="translate(448, 0)">
+    <rect x="0.5" y="0.5" width="431" height="229" rx="14" fill="url(#cardBg)" stroke="#242429" stroke-width="1"/>
+    <g clip-path="url(#cardClipRight)">
+      <rect x="0" y="0" width="432" height="230" fill="url(#emeraldWash)"/>
+      <line x1="18" y1="1" x2="360" y2="1" stroke="url(#topEdge)" stroke-width="1"/>
+    </g>
+
+    <!-- Status Pill: PRIVADO · 90% -->
+    <g transform="translate(20, 20)">
+      <rect x="0" y="0" width="112" height="22" rx="11" fill="#141418" stroke="#2E2E35" stroke-width="1"/>
+      <circle cx="12" cy="11" r="3" fill="#34D17C" class="anim-dot"/>
+      <text x="21" y="14.5" class="mono" font-size="9.5" font-weight="600" fill="#F4F4F6" letter-spacing="0.4">PRIVADO · <tspan fill="#34D17C">90%</tspan></text>
+    </g>
+
+    <!-- Text Content (strictly x=20..264) -->
+    <text x="20" y="74" class="sans" font-size="17.5" font-weight="600" fill="#F4F4F6" letter-spacing="-0.2">Arriendo de Cabañas</text>
+    <text x="20" y="94" class="sans" font-size="11.5" font-weight="500" fill="#71717A">Aplicación web · Multi-empresa</text>
+
+    <text x="20" y="122" class="sans" font-size="10.8" fill="#A1A1AA">Reservas multi-empresa, temporadas, inventario,</text>
+    <text x="20" y="139" class="sans" font-size="10.8" fill="#A1A1AA">pagos Webpay Plus y sincronización iCal.</text>
+
+    <!-- Right Blueprint Illustration: Geometric A-Frame Cabin + iCal/Webpay Range Bar -->
+    <g>
+      <rect x="276" y="18" width="138" height="138" rx="10" fill="#09090B" fill-opacity="0.72" stroke="#242429" stroke-width="1"/>
+      <!-- Corner Blueprint Ticks -->
+      <path d="M 282 26 L 282 22 L 286 22" fill="none" stroke="#2E2E35" stroke-width="1"/>
+      <path d="M 404 22 L 408 22 L 408 26" fill="none" stroke="#2E2E35" stroke-width="1"/>
+      <path d="M 282 146 L 282 150 L 286 150" fill="none" stroke="#2E2E35" stroke-width="1"/>
+      <path d="M 404 150 L 408 150 L 408 146" fill="none" stroke="#2E2E35" stroke-width="1"/>
+
+      <!-- Architectural Elevation Guides -->
+      <line x1="288" y1="96" x2="402" y2="96" stroke="#242429" stroke-width="1"/>
+      <line x1="345" y1="28" x2="345" y2="96" stroke="#242429" stroke-width="0.9" stroke-dasharray="2 3"/>
+
+      <!-- Minimalist Site Trees (left & right) -->
+      <g stroke="#2E2E35" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="299" y1="96" x2="299" y2="78"/>
+        <path d="M 294 87 L 299 77 L 304 87"/>
+        <line x1="391" y1="96" x2="391" y2="76"/>
+        <path d="M 386 86 L 391 75 L 396 86"/>
+      </g>
+
+      <!-- Geometric A-Frame Cabin Wireframe -->
+      <polygon points="345,33 383,96 307,96" fill="#141418" fill-opacity="0.65" stroke="#A1A1AA" stroke-width="1.3" stroke-linejoin="round"/>
+      <!-- Roof Eave Extensions -->
+      <line x1="302" y1="96" x2="311" y2="96" stroke="#A1A1AA" stroke-width="1.3" stroke-linecap="round"/>
+      <line x1="379" y1="96" x2="388" y2="96" stroke="#A1A1AA" stroke-width="1.3" stroke-linecap="round"/>
+      <!-- Loft Structural Beam -->
+      <line x1="325" y1="67" x2="365" y2="67" stroke="#2E2E35" stroke-width="1"/>
+      <!-- Upper Triangular Window (Emerald Glow) -->
+      <polygon points="345,46 356,63 334,63" fill="rgba(52,209,124,0.18)" stroke="#34D17C" stroke-width="1.1" stroke-linejoin="round" class="anim-glow"/>
+      <!-- Lower Doorway -->
+      <rect x="338" y="75" width="14" height="21" rx="1.5" fill="#0E0E11" stroke="#A1A1AA" stroke-width="1"/>
+      <circle cx="348.5" cy="86" r="1" fill="#34D17C"/>
+      <!-- Apex Telemetry Node -->
+      <circle cx="345" cy="33" r="2.2" fill="#34D17C" class="anim-dot"/>
+
+      <!-- Synced Calendar Range Bar -->
+      <rect x="288" y="106" width="114" height="14" rx="4" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <!-- Day Grid Ticks -->
+      <line x1="304" y1="107" x2="304" y2="119" stroke="#242429" stroke-width="0.8"/>
+      <line x1="320" y1="107" x2="320" y2="119" stroke="#242429" stroke-width="0.8"/>
+      <line x1="336" y1="107" x2="336" y2="119" stroke="#242429" stroke-width="0.8"/>
+      <line x1="352" y1="107" x2="352" y2="119" stroke="#242429" stroke-width="0.8"/>
+      <line x1="368" y1="107" x2="368" y2="119" stroke="#242429" stroke-width="0.8"/>
+      <line x1="384" y1="107" x2="384" y2="119" stroke="#242429" stroke-width="0.8"/>
+
+      <!-- Active Emerald Range Segment -->
+      <g class="anim-range">
+        <rect x="307" y="108" width="60" height="10" rx="3" fill="rgba(52,209,124,0.22)" stroke="#34D17C" stroke-width="1.1"/>
+        <circle cx="311.5" cy="113" r="1.8" fill="#34D17C"/>
+        <circle cx="362.5" cy="113" r="1.8" fill="#34D17C"/>
+      </g>
+
+      <!-- Synced Pill Label: iCal · Webpay -->
+      <rect x="288" y="126" width="114" height="20" rx="6" fill="rgba(52,209,124,0.10)" stroke="#34D17C" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="301" cy="136" r="2.2" fill="#34D17C" class="anim-dot"/>
+      <text x="350" y="139.2" class="mono" font-size="9" font-weight="600" fill="#34D17C" text-anchor="middle">iCal · Webpay</text>
+    </g>
+
+    <!-- Subtle Hairline Divider -->
+    <line x1="20" y1="168" x2="414" y2="168" stroke="url(#dividerLine)" stroke-width="1"/>
+
+    <!-- Bottom Tech Tags -->
+    <g transform="translate(20, 182)">
+      <rect x="0" y="0" width="44" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="22" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">Java</text>
+
+      <rect x="51" y="0" width="84" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="93" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">Spring Boot</text>
+
+      <rect x="142" y="0" width="48" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="166" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">React</text>
+
+      <rect x="197" y="0" width="48" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="221" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">MySQL</text>
+
+      <rect x="252" y="0" width="54" height="24" rx="6" fill="#141418" stroke="#242429" stroke-width="1"/>
+      <text x="279" y="15.5" class="mono" font-size="10" fill="#A1A1AA" text-anchor="middle">Webpay</text>
+    </g>
+  </g>
+</svg>

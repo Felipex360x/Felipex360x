@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="145" viewBox="0 0 880 145" fill="none" role="img" aria-labelledby="footer-title footer-desc">
+  <title id="footer-title">Felipe Acuña — Contacto y disponibilidad Full-Stack</title>
+  <desc id="footer-desc">Tarjeta editorial de cierre: ¿Buscas practicante o Junior Full-Stack? Disponible en modalidad presencial, híbrida o remota. Enlaces a Portafolio, LinkedIn y Correo.</desc>
+
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="879" height="144" rx="16"/>
+    </clipPath>
+
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#F4F4F6" fill-opacity="0.055"/>
+    </pattern>
+
+    <radialGradient id="dot-fade" cx="50%" cy="50%" r="65%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+    </radialGradient>
+
+    <mask id="dot-mask">
+      <rect x="0" y="0" width="880" height="145" fill="url(#dot-fade)"/>
+    </mask>
+
+    <radialGradient id="emerald-horizon" cx="50%" cy="100%" r="55%" fx="50%" fy="100%">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.20"/>
+      <stop offset="42%" stop-color="#34D17C" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#34D17C" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="horizon-rim" x1="160" y1="144" x2="720" y2="144" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D17C" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34D17C" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="top-edge" x1="40" y1="1" x2="840" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E2E35" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2E2E35" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#2E2E35" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hairline-rule" x1="36" y1="102" x2="844" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E2E35" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#242429" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#242429" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .headline {
+      font-size: 22px;
+      font-weight: 700;
+      fill: #F4F4F6;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-size: 13px;
+      font-weight: 400;
+      fill: #A1A1AA;
+    }
+    .footer-meta {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+    }
+    .horizon-pulse {
+      animation: horizonBreath 6s ease-in-out infinite;
+    }
+    .status-core {
+      animation: dotPulse 3.8s ease-in-out infinite;
+    }
+    .status-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ringPulse 3.8s ease-in-out infinite;
+    }
+    @keyframes horizonBreath {
+      0%, 100% { opacity: 0.82; }
+      50% { opacity: 1; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @keyframes ringPulse {
+      0% { transform: scale(1); opacity: 0.45; }
+      70% { transform: scale(2.2); opacity: 0; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .horizon-pulse, .status-core, .status-ring {
+        animation: none;
+      }
+      .status-ring {
+        opacity: 0.25;
+      }
+    }
+  </style>
+
+  <!-- Clipped card interior -->
+  <g clip-path="url(#card-clip)">
+    <!-- Obsidian base surface -->
+    <rect x="0" y="0" width="880" height="145" fill="#09090B"/>
+
+    <!-- Subtle architectural dot-grid texture -->
+    <rect x="0" y="0" width="880" height="145" fill="url(#dot-grid)" mask="url(#dot-mask)"/>
+
+    <!-- Soft bottom-center emerald horizon glow -->
+    <ellipse class="horizon-pulse" cx="440" cy="145" rx="340" ry="74" fill="url(#emerald-horizon)"/>
+    <line class="horizon-pulse" x1="160" y1="144" x2="720" y2="144" stroke="url(#horizon-rim)" stroke-width="1.2"/>
+
+    <!-- Subtle top-lit rim -->
+    <line x1="40" y1="1" x2="840" y2="1" stroke="url(#top-edge)" stroke-width="1"/>
+
+    <!-- Right-side decorative geometric monogram watermark (F at 0.06 opacity) -->
+    <g transform="translate(748, 16)" opacity="0.06" aria-hidden="true">
+      <path d="M 0 0 H 92 L 82 20 H 22 V 46 H 70 L 62 64 H 22 V 114 H 0 Z" fill="#F4F4F6"/>
+      <path d="M -10 -6 H 98 V 120 H -10 Z" fill="none" stroke="#F4F4F6" stroke-width="1" stroke-dasharray="4 4"/>
+    </g>
+
+    <!-- Editorial CTA copy -->
+    <text x="36" y="48" class="sans headline">¿Buscas practicante o Junior Full-Stack?</text>
+    <text x="36" y="74" class="sans subtitle">Disponible en modalidad presencial, híbrida o remota. Hablemos sobre tu equipo o proyecto.</text>
+
+    <!-- Bottom hairline divider -->
+    <line x1="36" y1="102" x2="844" y2="102" stroke="url(#hairline-rule)" stroke-width="1"/>
+
+    <!-- Mono footer bar: left identity + status indicator -->
+    <circle class="status-ring" cx="40" cy="122" r="3" fill="#34D17C"/>
+    <circle class="status-core" cx="40" cy="122" r="3" fill="#34D17C"/>
+    <text x="52" y="126" class="mono footer-meta">
+      <tspan fill="#F4F4F6">FELIPE ACUÑA</tspan>
+      <tspan fill="#71717A"> · </tspan>
+      <tspan fill="#A1A1AA">FULL-STACK</tspan>
+    </text>
+
+    <!-- Mono footer bar: right contact labels -->
+    <text x="844" y="126" text-anchor="end" class="mono footer-meta">
+      <tspan fill="#34D17C">PORTAFOLIO</tspan>
+      <tspan fill="#A1A1AA"> · </tspan>
+      <tspan fill="#34D17C">LINKEDIN</tspan>
+      <tspan fill="#A1A1AA"> · </tspan>
+      <tspan fill="#34D17C">CORREO</tspan>
+    </text>
+  </g>
+
+  <!-- Outer hairline border -->
+  <rect x="0.5" y="0.5" width="879" height="144" rx="16" fill="none" stroke="#242429" stroke-width="1"/>
+</svg>

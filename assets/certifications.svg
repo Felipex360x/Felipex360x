@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="175" viewBox="0 0 880 175" role="img" aria-labelledby="cert-title cert-desc">
+  <title id="cert-title">Certificaciones e Insignias Verificadas — Felipe Acuña</title>
+  <desc id="cert-desc">Cuatro certificaciones verificadas en Red Hat System Administration (RH134, RH124) y Cisco (Introduction to Cybersecurity, Python Essentials 1).</desc>
+
+  <defs>
+    <clipPath id="outer-clip">
+      <rect x="0.5" y="0.5" width="879" height="174" rx="16"/>
+    </clipPath>
+
+    <radialGradient id="ambient-emerald" cx="50%" cy="0%" r="65%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.11"/>
+      <stop offset="45%" stop-color="#34D17C" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#34D17C" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="header-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E2E35"/>
+      <stop offset="50%" stop-color="#242429"/>
+      <stop offset="100%" stop-color="#242429" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="card-top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#34D17C" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#34D17C" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="card-top-neutral" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E2E35" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#242429" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#242429" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .header-left {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      fill: #A1A1AA;
+    }
+    .header-right {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      fill: #71717A;
+    }
+    .badge-accent {
+      font-size: 9.2px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      fill: #34D17C;
+    }
+    .badge-neutral {
+      font-size: 9.2px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      fill: #A1A1AA;
+    }
+    .card-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      fill: #F4F4F6;
+    }
+    .card-subtitle {
+      font-size: 13px;
+      font-weight: 500;
+      fill: #D4D4D8;
+    }
+    .card-footer {
+      font-size: 9.8px;
+      font-weight: 500;
+      fill: #71717A;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes shieldBreath {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.6; }
+    }
+
+    .telemetry-dot {
+      animation: pulseDot 3.8s ease-in-out infinite;
+    }
+    .shield-1 { animation: shieldBreath 5.2s ease-in-out 0s infinite; }
+    .shield-2 { animation: shieldBreath 5.2s ease-in-out 0.65s infinite; }
+    .shield-3 { animation: shieldBreath 5.2s ease-in-out 1.3s infinite; }
+    .shield-4 { animation: shieldBreath 5.2s ease-in-out 1.95s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .telemetry-dot,
+      .shield-1,
+      .shield-2,
+      .shield-3,
+      .shield-4 {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="879" height="174" rx="16" fill="#09090B" stroke="#242429" stroke-width="1"/>
+
+  <!-- Subtle overhead emerald ambient wash -->
+  <g clip-path="url(#outer-clip)">
+    <rect x="0" y="0" width="880" height="110" fill="url(#ambient-emerald)"/>
+  </g>
+
+  <!-- Header row -->
+  <circle cx="29" cy="24.5" r="3" fill="#34D17C" class="telemetry-dot"/>
+  <text x="40" y="28" class="mono header-left">CERTIFICACIONES E INSIGNIAS VERIFICADAS</text>
+  <text x="856" y="28" text-anchor="end" class="mono header-right">CREDLY · LINKEDIN</text>
+
+  <!-- Hairline divider -->
+  <line x1="24" y1="40.5" x2="856" y2="40.5" stroke="url(#header-divider)" stroke-width="1"/>
+
+  <!-- Card 1: Red Hat RH134 -->
+  <g transform="translate(24, 52)">
+    <rect x="0.5" y="0.5" width="198" height="102" rx="10" fill="#0E0E11" stroke="#222228" stroke-width="1"/>
+    <line x1="12" y1="1" x2="140" y2="1" stroke="url(#card-top-accent)" stroke-width="1"/>
+
+    <!-- Badge pill -->
+    <rect x="14" y="13" width="110" height="19" rx="5" fill="#34D17C" fill-opacity="0.12" stroke="#34D17C" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="21" y="25.5" class="mono badge-accent">RED HAT · RH134</text>
+
+    <!-- Verified shield (12x12) -->
+    <g transform="translate(173, 16.5)" class="shield-1">
+      <path d="M6 0.75 L10.75 2.5 V6.1 C10.75 8.85 8.75 10.85 6 11.5 C3.25 10.85 1.25 8.85 1.25 6.1 V2.5 Z" fill="#34D17C" fill-opacity="0.14" stroke="#34D17C" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M3.9 6.1 L5.35 7.55 L8.25 4.65" fill="none" stroke="#34D17C" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Title -->
+    <text x="14" y="51" class="sans card-title">System Admin II</text>
+    <text x="14" y="67.5" class="sans card-subtitle">(RH134 - RHA)</text>
+
+    <!-- Footer -->
+    <line x1="14" y1="79.5" x2="185" y2="79.5" stroke="#242429" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="14" y="93.5" class="mono card-footer">Red Hat · Ver. 9.3</text>
+  </g>
+
+  <!-- Card 2: Red Hat RH124 -->
+  <g transform="translate(235, 52)">
+    <rect x="0.5" y="0.5" width="198" height="102" rx="10" fill="#0E0E11" stroke="#222228" stroke-width="1"/>
+    <line x1="12" y1="1" x2="140" y2="1" stroke="url(#card-top-accent)" stroke-width="1"/>
+
+    <!-- Badge pill -->
+    <rect x="14" y="13" width="110" height="19" rx="5" fill="#34D17C" fill-opacity="0.12" stroke="#34D17C" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="21" y="25.5" class="mono badge-accent">RED HAT · RH124</text>
+
+    <!-- Verified shield (12x12) -->
+    <g transform="translate(173, 16.5)" class="shield-2">
+      <path d="M6 0.75 L10.75 2.5 V6.1 C10.75 8.85 8.75 10.85 6 11.5 C3.25 10.85 1.25 8.85 1.25 6.1 V2.5 Z" fill="#34D17C" fill-opacity="0.14" stroke="#34D17C" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M3.9 6.1 L5.35 7.55 L8.25 4.65" fill="none" stroke="#34D17C" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Title -->
+    <text x="14" y="51" class="sans card-title">System Admin I</text>
+    <text x="14" y="67.5" class="sans card-subtitle">(RH124 - RHA)</text>
+
+    <!-- Footer -->
+    <line x1="14" y1="79.5" x2="185" y2="79.5" stroke="#242429" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="14" y="93.5" class="mono card-footer">Red Hat · Ver. 9.3</text>
+  </g>
+
+  <!-- Card 3: Cisco Security -->
+  <g transform="translate(446, 52)">
+    <rect x="0.5" y="0.5" width="198" height="102" rx="10" fill="#0E0E11" stroke="#222228" stroke-width="1"/>
+    <line x1="12" y1="1" x2="140" y2="1" stroke="url(#card-top-neutral)" stroke-width="1"/>
+
+    <!-- Badge pill -->
+    <rect x="14" y="13" width="116" height="19" rx="5" fill="#141418" stroke="#242429" stroke-width="1"/>
+    <text x="21" y="25.5" class="mono badge-neutral">CISCO · SECURITY</text>
+
+    <!-- Verified shield (12x12) -->
+    <g transform="translate(173, 16.5)" class="shield-3">
+      <path d="M6 0.75 L10.75 2.5 V6.1 C10.75 8.85 8.75 10.85 6 11.5 C3.25 10.85 1.25 8.85 1.25 6.1 V2.5 Z" fill="#34D17C" fill-opacity="0.14" stroke="#34D17C" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M3.9 6.1 L5.35 7.55 L8.25 4.65" fill="none" stroke="#34D17C" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Title -->
+    <text x="14" y="51" class="sans card-title">Introduction to</text>
+    <text x="14" y="67.5" class="sans card-subtitle">Cybersecurity</text>
+
+    <!-- Footer -->
+    <line x1="14" y1="79.5" x2="185" y2="79.5" stroke="#242429" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="14" y="93.5" class="mono card-footer">Cisco · Credly</text>
+  </g>
+
+  <!-- Card 4: Cisco Python -->
+  <g transform="translate(657, 52)">
+    <rect x="0.5" y="0.5" width="198" height="102" rx="10" fill="#0E0E11" stroke="#222228" stroke-width="1"/>
+    <line x1="12" y1="1" x2="140" y2="1" stroke="url(#card-top-neutral)" stroke-width="1"/>
+
+    <!-- Badge pill -->
+    <rect x="14" y="13" width="104" height="19" rx="5" fill="#141418" stroke="#242429" stroke-width="1"/>
+    <text x="21" y="25.5" class="mono badge-neutral">CISCO · PYTHON</text>
+
+    <!-- Verified shield (12x12) -->
+    <g transform="translate(173, 16.5)" class="shield-4">
+      <path d="M6 0.75 L10.75 2.5 V6.1 C10.75 8.85 8.75 10.85 6 11.5 C3.25 10.85 1.25 8.85 1.25 6.1 V2.5 Z" fill="#34D17C" fill-opacity="0.14" stroke="#34D17C" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="M3.9 6.1 L5.35 7.55 L8.25 4.65" fill="none" stroke="#34D17C" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Title -->
+    <text x="14" y="51" class="sans card-title">Python</text>
+    <text x="14" y="67.5" class="sans card-subtitle">Essentials 1</text>
+
+    <!-- Footer -->
+    <line x1="14" y1="79.5" x2="185" y2="79.5" stroke="#242429" stroke-opacity="0.65" stroke-width="1"/>
+    <text x="14" y="93.5" class="mono card-footer">Cisco · Credly</text>
+  </g>
+</svg>

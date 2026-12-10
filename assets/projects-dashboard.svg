@@ -1,268 +1,397 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="790" viewBox="0 0 880 790" role="img" aria-label="Dashboard de Progreso de Proyectos — Felipe Acuña">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="830" viewBox="0 0 880 830" role="img" aria-labelledby="dashboard-title dashboard-desc">
+  <title id="dashboard-title">Dashboard de Proyectos — Felipe Acuña</title>
+  <desc id="dashboard-desc">Panel de progreso en vivo con 17 proyectos: 6 activos o entregados con 91% de avance promedio y 11 proyectos en planificación.</desc>
+
   <defs>
-    <clipPath id="dash-clip">
-      <rect x="1" y="1" width="878" height="788" rx="15.5" />
+    <clipPath id="outer-clip">
+      <rect x="0.5" y="0.5" width="879" height="829" rx="16" />
     </clipPath>
-    <radialGradient id="dash-glow" cx="92%" cy="6%" r="40%" fx="92%" fy="6%">
-      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.08" />
-      <stop offset="60%" stop-color="#34D17C" stop-opacity="0.02" />
+
+    <clipPath id="telemetry-clip">
+      <rect x="44" y="175" width="792" height="8" rx="4" />
+    </clipPath>
+
+    <radialGradient id="emerald-sheen" cx="50%" cy="0%" r="58%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.12" />
+      <stop offset="45%" stop-color="#34D17C" stop-opacity="0.04" />
       <stop offset="100%" stop-color="#34D17C" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="bar-fill" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#28B568" />
+
+    <linearGradient id="card-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141418" />
+      <stop offset="100%" stop-color="#0E0E11" />
+    </linearGradient>
+
+    <linearGradient id="top-edge-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E2E35" stop-opacity="0" />
+      <stop offset="25%" stop-color="#2E2E35" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#34D17C" stop-opacity="0.55" />
+      <stop offset="75%" stop-color="#2E2E35" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#2E2E35" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="divider-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E2E35" />
+      <stop offset="50%" stop-color="#242429" />
+      <stop offset="100%" stop-color="#242429" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="bar-emerald" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1F8A52" />
       <stop offset="100%" stop-color="#34D17C" />
     </linearGradient>
-    <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    </style>
+
+    <pattern id="blueprint-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#242429" opacity="0.45" />
+    </pattern>
   </defs>
 
-  <!-- Base Card -->
-  <rect x="0.5" y="0.5" width="879" height="789" rx="16" fill="#0D0D0D" stroke="#262626" stroke-width="1" />
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
 
-  <!-- Subtle Radial Accent -->
-  <g clip-path="url(#dash-clip)">
-    <rect x="0" y="0" width="880" height="790" fill="url(#dash-glow)" />
+    .pulse-core {
+      animation: statusPulse 3.8s ease-in-out infinite;
+    }
+    .pulse-ring {
+      transform-origin: 35px 30px;
+      animation: ringBreath 3.8s ease-in-out infinite;
+    }
+    .sheen-breath {
+      animation: sheenGlow 6s ease-in-out infinite;
+    }
+    .telemetry-fill {
+      transform-origin: 44px 179px;
+      animation: barEnter 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .bar-fill {
+      transform-origin: 612px 0px;
+      animation: barEnter 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .d1 { animation-delay: 0.08s; }
+    .d2 { animation-delay: 0.16s; }
+    .d3 { animation-delay: 0.24s; }
+    .d4 { animation-delay: 0.32s; }
+    .d5 { animation-delay: 0.40s; }
+    .d6 { animation-delay: 0.48s; }
+
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes ringBreath {
+      0%, 100% { opacity: 0.35; transform: scale(1); }
+      50% { opacity: 0.08; transform: scale(2.1); }
+    }
+    @keyframes sheenGlow {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.55; }
+    }
+    @keyframes barEnter {
+      0% { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-core, .pulse-ring, .sheen-breath, .telemetry-fill, .bar-fill {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Outer Card Base -->
+  <g clip-path="url(#outer-clip)">
+    <rect x="0" y="0" width="880" height="830" fill="#09090B" />
+    <rect x="0" y="0" width="880" height="220" fill="url(#blueprint-dots)" opacity="0.55" />
+    <rect x="0" y="0" width="880" height="280" fill="url(#emerald-sheen)" class="sheen-breath" />
+    <line x1="80" y1="1" x2="800" y2="1" stroke="url(#top-edge-glow)" stroke-width="1.5" />
   </g>
+  <rect x="0.5" y="0.5" width="879" height="829" rx="16" fill="none" stroke="#242429" stroke-width="1" />
 
   <!-- Header Bar -->
-  <circle cx="36" cy="24" r="3.5" fill="#34D17C" />
-  <text x="48" y="28" class="mono" font-size="11" font-weight="600" fill="#D8D8D8" letter-spacing="1.4">PROYECTOS · DASHBOARD DE PROGRESO</text>
-  <text x="848" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="500" fill="#7A7A7A" letter-spacing="0.6">Actualizado · 2026</text>
-  <line x1="32" y1="44" x2="848" y2="44" stroke="#1E1E1E" stroke-width="1" />
-
-  <!-- Top KPI Row (4 Equal Cards: width=192, gap=16) -->
-  <!-- KPI 1: 17 -->
-  <g transform="translate(32, 56)">
-    <rect x="0" y="0" width="192" height="66" rx="10" fill="#131313" stroke="#242424" stroke-width="1" />
-    <text x="16" y="34" class="sans" font-size="25" font-weight="700" fill="#F2F2F2" letter-spacing="-0.5">17</text>
-    <text x="16" y="53" class="mono" font-size="9" font-weight="500" fill="#8A8A8A" letter-spacing="0.6">PROYECTOS TOTALES</text>
+  <g id="header">
+    <circle cx="35" cy="30" r="4" fill="#34D17C" class="pulse-ring" />
+    <circle cx="35" cy="30" r="3.5" fill="#34D17C" class="pulse-core" />
+    <text x="48" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.1" fill="#F4F4F6">DASHBOARD DE PROYECTOS <tspan fill="#71717A">·</tspan> <tspan fill="#A1A1AA">PROGRESO EN VIVO</tspan></text>
+    <text x="852" y="34" text-anchor="end" class="mono" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#71717A">17 REPOSITORIOS · 2026</text>
+    <line x1="28" y1="50" x2="852" y2="50" stroke="url(#divider-grad)" stroke-width="1" />
   </g>
 
-  <!-- KPI 2: 6 (Emerald Accent) -->
-  <g transform="translate(240, 56)">
-    <rect x="0" y="0" width="192" height="66" rx="10" fill="#131313" stroke="#242424" stroke-width="1" />
-    <rect x="16" y="0.5" width="32" height="2" rx="1" fill="#34D17C" />
-    <text x="16" y="34" class="sans" font-size="25" font-weight="700" fill="#34D17C" letter-spacing="-0.5">6</text>
-    <text x="16" y="53" class="mono" font-size="9" font-weight="500" fill="#8A8A8A" letter-spacing="0.6">ACTIVOS / ENTREGADOS</text>
+  <!-- Row 1: 4 Equal KPI Cards (y=62 to y=132, height=70) -->
+  <g id="kpi-row">
+    <!-- KPI 1 -->
+    <rect x="28" y="62" width="197" height="70" rx="10" fill="url(#card-grad)" stroke="#242429" stroke-width="1" />
+    <rect x="44" y="62" width="36" height="2" rx="1" fill="#2E2E35" />
+    <text x="44" y="100" class="mono" font-size="27" font-weight="700" fill="#F4F4F6">17</text>
+    <text x="44" y="119" class="mono" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">PROYECTOS TOTALES</text>
+
+    <!-- KPI 2 -->
+    <rect x="237" y="62" width="197" height="70" rx="10" fill="url(#card-grad)" stroke="#242429" stroke-width="1" />
+    <rect x="253" y="62" width="44" height="2" rx="1" fill="#34D17C" opacity="0.85" />
+    <text x="253" y="100" class="mono" font-size="27" font-weight="700" fill="#34D17C">6</text>
+    <text x="253" y="119" class="mono" font-size="9" font-weight="500" letter-spacing="0.6" fill="#A1A1AA">ACTIVOS / ENTREGADOS</text>
+
+    <!-- KPI 3 -->
+    <rect x="446" y="62" width="197" height="70" rx="10" fill="url(#card-grad)" stroke="#242429" stroke-width="1" />
+    <rect x="462" y="62" width="36" height="2" rx="1" fill="#2E2E35" />
+    <text x="462" y="100" class="mono" font-size="27" font-weight="700" fill="#F4F4F6">11</text>
+    <text x="462" y="119" class="mono" font-size="9" font-weight="500" letter-spacing="0.6" fill="#71717A">EN PLANIFICACIÓN</text>
+
+    <!-- KPI 4 -->
+    <rect x="655" y="62" width="197" height="70" rx="10" fill="url(#card-grad)" stroke="#242429" stroke-width="1" />
+    <rect x="671" y="62" width="44" height="2" rx="1" fill="#34D17C" opacity="0.45" />
+    <text x="671" y="100" class="mono" font-size="27" font-weight="700" fill="#F4F4F6">91<tspan font-size="20" fill="#34D17C">%</tspan></text>
+    <text x="671" y="119" class="mono" font-size="9" font-weight="500" letter-spacing="0.4" fill="#71717A">AVANCE PROMEDIO (ACTIVOS)</text>
   </g>
 
-  <!-- KPI 3: 11 -->
-  <g transform="translate(448, 56)">
-    <rect x="0" y="0" width="192" height="66" rx="10" fill="#131313" stroke="#242424" stroke-width="1" />
-    <text x="16" y="34" class="sans" font-size="25" font-weight="700" fill="#F2F2F2" letter-spacing="-0.5">11</text>
-    <text x="16" y="53" class="mono" font-size="9" font-weight="500" fill="#8A8A8A" letter-spacing="0.6">EN PLANIFICACIÓN</text>
+  <!-- Row 2: Distribution Telemetry Bar (y=144 to y=194, height=50) -->
+  <g id="telemetry-row">
+    <rect x="28" y="144" width="824" height="50" rx="10" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+    <text x="44" y="164" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#A1A1AA">COMPOSICIÓN DEL PORTAFOLIO</text>
+
+    <!-- Right-aligned Legend -->
+    <circle cx="378" cy="160.5" r="3" fill="#34D17C" />
+    <text x="387" y="164" class="mono" font-size="9.5" fill="#A1A1AA">Completado / Producción (3)</text>
+
+    <circle cx="561" cy="160.5" r="3" fill="#1F8A52" />
+    <text x="570" y="164" class="mono" font-size="9.5" fill="#A1A1AA">En desarrollo activo (3)</text>
+
+    <circle cx="724" cy="160.5" r="3" fill="#27272E" stroke="#3F3F46" stroke-width="0.8" />
+    <text x="733" y="164" class="mono" font-size="9.5" fill="#71717A">Planificación (11)</text>
+
+    <!-- Segmented Bar Track -->
+    <rect x="44" y="175" width="792" height="8" rx="4" fill="#141418" />
+    <g clip-path="url(#telemetry-clip)">
+      <g class="telemetry-fill">
+        <rect x="44" y="175" width="139" height="8" fill="#34D17C" />
+        <rect x="186" y="175" width="139" height="8" fill="#1F8A52" />
+        <rect x="328" y="175" width="508" height="8" fill="#27272E" />
+      </g>
+    </g>
   </g>
 
-  <!-- KPI 4: 91% -->
-  <g transform="translate(656, 56)">
-    <rect x="0" y="0" width="192" height="66" rx="10" fill="#131313" stroke="#242424" stroke-width="1" />
-    <text x="16" y="34" class="sans" font-size="25" font-weight="700" fill="#F2F2F2" letter-spacing="-0.5">91%</text>
-    <text x="16" y="53" class="mono" font-size="8.8" font-weight="500" fill="#8A8A8A" letter-spacing="0.35">AVANCE PROMEDIO (ACTIVOS)</text>
-  </g>
+  <!-- Row 3: Selected Projects (y=212 to y=506) -->
+  <g id="selected-projects">
+    <text x="28" y="214" class="mono" font-size="10" font-weight="600" letter-spacing="1.1" fill="#A1A1AA">PROYECTOS SELECCIONADOS <tspan fill="#34D17C">(6)</tspan></text>
+    <text x="852" y="214" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.6" fill="#71717A">ESTADO Y PROGRESO</text>
 
-  <!-- Section 1 Header -->
-  <text x="32" y="148" class="mono" font-size="10.5" font-weight="600" fill="#A3A3A3" letter-spacing="1.3">PROYECTOS SELECCIONADOS (6)</text>
-  <text x="848" y="148" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#666666" letter-spacing="1">ESTADO · AVANCE</text>
+    <!-- Project 1: y=224 -->
+    <g transform="translate(0, 224)">
+      <rect x="28" y="0" width="824" height="42" rx="9" fill="#111115" stroke="#202026" stroke-width="1" />
+      <rect x="36" y="11" width="2.5" height="20" rx="1.25" fill="#34D17C" />
+      <text x="48" y="18" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Agendamiento de Citas</text>
+      <text x="48" y="33" class="mono" font-size="9.5" fill="#71717A">Java · Spring Boot · React · MySQL · Docker</text>
 
-  <!-- Section 1 Rows (height=44, gap=6, stride=50) -->
-  <!-- Row 1: Agendamiento de Citas (100%) -->
-  <g transform="translate(32, 160)">
-    <rect x="0" y="0" width="816" height="44" rx="9" fill="#121212" stroke="#222222" stroke-width="1" />
-    <text x="16" y="18.5" class="sans" font-size="13" font-weight="600" fill="#F2F2F2">Agendamiento de Citas</text>
-    <text x="16" y="34" class="sans" font-size="10.5" font-weight="400" fill="#8A8A8A">Java · Spring Boot · React · MySQL · Docker</text>
+      <rect x="424" y="10" width="168" height="22" rx="11" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.3" stroke-width="1" />
+      <circle cx="437" cy="21" r="2.8" fill="#34D17C" />
+      <text x="446" y="24.5" class="mono" font-size="9" font-weight="600" letter-spacing="0.5" fill="#34D17C">PÚBLICO · COMPLETADO</text>
 
-    <rect x="394" y="12" width="166" height="20" rx="10" fill="#102218" stroke="#1E4A32" stroke-width="1" />
-    <text x="477" y="25" text-anchor="middle" class="mono" font-size="9" font-weight="600" fill="#34D17C" letter-spacing="0.6">PÚBLICO · COMPLETADO</text>
+      <rect x="612" y="18" width="176" height="6" rx="3" fill="#1A1A20" />
+      <rect x="612" y="18" width="176" height="6" rx="3" fill="url(#bar-emerald)" class="bar-fill d1" />
+      <text x="836" y="25" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#34D17C">100%</text>
+    </g>
 
-    <rect x="582" y="19" width="164" height="6" rx="3" fill="#1F1F1F" />
-    <rect x="582" y="19" width="164" height="6" rx="3" fill="url(#bar-fill)" />
-    <text x="800" y="26" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#34D17C">100%</text>
-  </g>
+    <!-- Project 2: y=272 -->
+    <g transform="translate(0, 272)">
+      <rect x="28" y="0" width="824" height="42" rx="9" fill="#111115" stroke="#202026" stroke-width="1" />
+      <rect x="36" y="11" width="2.5" height="20" rx="1.25" fill="#34D17C" opacity="0.88" />
+      <text x="48" y="18" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">PizzaMetrics</text>
+      <text x="48" y="33" class="mono" font-size="9.5" fill="#71717A">Next.js · React · TypeScript · Tailwind · Supabase</text>
 
-  <!-- Row 2: PizzaMetrics (95%) -->
-  <g transform="translate(32, 210)">
-    <rect x="0" y="0" width="816" height="44" rx="9" fill="#121212" stroke="#222222" stroke-width="1" />
-    <text x="16" y="18.5" class="sans" font-size="13" font-weight="600" fill="#F2F2F2">PizzaMetrics</text>
-    <text x="16" y="34" class="sans" font-size="10.5" font-weight="400" fill="#8A8A8A">Next.js · React · TypeScript · Tailwind · Supabase</text>
+      <rect x="424" y="10" width="168" height="22" rx="11" fill="#141418" stroke="#2E2E35" stroke-width="1" />
+      <circle cx="437" cy="21" r="2.8" fill="#34D17C" />
+      <text x="446" y="24.5" class="mono" font-size="9" font-weight="500" letter-spacing="0.5" fill="#F4F4F6">PRIVADO · PRODUCCIÓN</text>
 
-    <rect x="394" y="12" width="166" height="20" rx="10" fill="#161616" stroke="#292929" stroke-width="1" />
-    <text x="477" y="25" text-anchor="middle" class="mono" font-size="9" font-weight="500" fill="#C4C4C4" letter-spacing="0.6">PRIVADO · PRODUCCIÓN</text>
+      <rect x="612" y="18" width="176" height="6" rx="3" fill="#1A1A20" />
+      <rect x="612" y="18" width="167" height="6" rx="3" fill="url(#bar-emerald)" class="bar-fill d2" />
+      <text x="836" y="25" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F4F4F6">95%</text>
+    </g>
 
-    <rect x="582" y="19" width="164" height="6" rx="3" fill="#1F1F1F" />
-    <rect x="582" y="19" width="155.8" height="6" rx="3" fill="url(#bar-fill)" />
-    <text x="800" y="26" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#F2F2F2">95%</text>
-  </g>
+    <!-- Project 3: y=320 -->
+    <g transform="translate(0, 320)">
+      <rect x="28" y="0" width="824" height="42" rx="9" fill="#111115" stroke="#202026" stroke-width="1" />
+      <rect x="36" y="11" width="2.5" height="20" rx="1.25" fill="#34D17C" opacity="0.88" />
+      <text x="48" y="18" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Portafolio de Dibujos</text>
+      <text x="48" y="33" class="mono" font-size="9.5" fill="#71717A">HTML · CSS · JavaScript · Supabase · Vercel</text>
 
-  <!-- Row 3: Portafolio de Dibujos (95%) -->
-  <g transform="translate(32, 260)">
-    <rect x="0" y="0" width="816" height="44" rx="9" fill="#121212" stroke="#222222" stroke-width="1" />
-    <text x="16" y="18.5" class="sans" font-size="13" font-weight="600" fill="#F2F2F2">Portafolio de Dibujos</text>
-    <text x="16" y="34" class="sans" font-size="10.5" font-weight="400" fill="#8A8A8A">HTML · CSS · JavaScript · Supabase · Vercel</text>
+      <rect x="424" y="10" width="168" height="22" rx="11" fill="#141418" stroke="#2E2E35" stroke-width="1" />
+      <circle cx="437" cy="21" r="2.8" fill="#34D17C" />
+      <text x="446" y="24.5" class="mono" font-size="9" font-weight="500" letter-spacing="0.5" fill="#F4F4F6">PRIVADO · PRODUCCIÓN</text>
 
-    <rect x="394" y="12" width="166" height="20" rx="10" fill="#161616" stroke="#292929" stroke-width="1" />
-    <text x="477" y="25" text-anchor="middle" class="mono" font-size="9" font-weight="500" fill="#C4C4C4" letter-spacing="0.6">PRIVADO · PRODUCCIÓN</text>
+      <rect x="612" y="18" width="176" height="6" rx="3" fill="#1A1A20" />
+      <rect x="612" y="18" width="167" height="6" rx="3" fill="url(#bar-emerald)" class="bar-fill d3" />
+      <text x="836" y="25" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F4F4F6">95%</text>
+    </g>
 
-    <rect x="582" y="19" width="164" height="6" rx="3" fill="#1F1F1F" />
-    <rect x="582" y="19" width="155.8" height="6" rx="3" fill="url(#bar-fill)" />
-    <text x="800" y="26" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#F2F2F2">95%</text>
-  </g>
+    <!-- Project 4: y=368 -->
+    <g transform="translate(0, 368)">
+      <rect x="28" y="0" width="824" height="42" rx="9" fill="#111115" stroke="#202026" stroke-width="1" />
+      <rect x="36" y="11" width="2.5" height="20" rx="1.25" fill="#1F8A52" />
+      <text x="48" y="18" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Arriendo de Cabañas</text>
+      <text x="48" y="33" class="mono" font-size="9.5" fill="#71717A">Java · Spring Boot · React · MySQL · Webpay</text>
 
-  <!-- Row 4: Arriendo de Cabañas (90%) -->
-  <g transform="translate(32, 310)">
-    <rect x="0" y="0" width="816" height="44" rx="9" fill="#121212" stroke="#222222" stroke-width="1" />
-    <text x="16" y="18.5" class="sans" font-size="13" font-weight="600" fill="#F2F2F2">Arriendo de Cabañas</text>
-    <text x="16" y="34" class="sans" font-size="10.5" font-weight="400" fill="#8A8A8A">Java · Spring Boot · React · MySQL · Webpay</text>
+      <rect x="424" y="10" width="168" height="22" rx="11" fill="#141418" stroke="#242429" stroke-width="1" />
+      <circle cx="437" cy="21" r="2.8" fill="#34D17C" class="pulse-core" />
+      <text x="446" y="24.5" class="mono" font-size="9" font-weight="500" letter-spacing="0.5" fill="#A1A1AA">PRIVADO · ACTIVO</text>
 
-    <rect x="394" y="12" width="166" height="20" rx="10" fill="#161616" stroke="#292929" stroke-width="1" />
-    <text x="477" y="25" text-anchor="middle" class="mono" font-size="9" font-weight="500" fill="#B4B4B4" letter-spacing="0.6">PRIVADO · ACTIVO</text>
+      <rect x="612" y="18" width="176" height="6" rx="3" fill="#1A1A20" />
+      <rect x="612" y="18" width="158" height="6" rx="3" fill="#34D17C" opacity="0.88" class="bar-fill d4" />
+      <text x="836" y="25" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F4F4F6">90%</text>
+    </g>
 
-    <rect x="582" y="19" width="164" height="6" rx="3" fill="#1F1F1F" />
-    <rect x="582" y="19" width="147.6" height="6" rx="3" fill="url(#bar-fill)" />
-    <text x="800" y="26" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#F2F2F2">90%</text>
-  </g>
+    <!-- Project 5: y=416 -->
+    <g transform="translate(0, 416)">
+      <rect x="28" y="0" width="824" height="42" rx="9" fill="#111115" stroke="#202026" stroke-width="1" />
+      <rect x="36" y="11" width="2.5" height="20" rx="1.25" fill="#1F8A52" />
+      <text x="48" y="18" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Dashboard IA</text>
+      <text x="48" y="33" class="mono" font-size="9.5" fill="#71717A">Next.js · TypeScript · PostgreSQL</text>
 
-  <!-- Row 5: Dashboard IA (85%) -->
-  <g transform="translate(32, 360)">
-    <rect x="0" y="0" width="816" height="44" rx="9" fill="#121212" stroke="#222222" stroke-width="1" />
-    <text x="16" y="18.5" class="sans" font-size="13" font-weight="600" fill="#F2F2F2">Dashboard IA</text>
-    <text x="16" y="34" class="sans" font-size="10.5" font-weight="400" fill="#8A8A8A">Next.js · TypeScript · PostgreSQL</text>
+      <rect x="424" y="10" width="168" height="22" rx="11" fill="#141418" stroke="#242429" stroke-width="1" />
+      <circle cx="437" cy="21" r="2.8" fill="#34D17C" class="pulse-core" />
+      <text x="446" y="24.5" class="mono" font-size="9" font-weight="500" letter-spacing="0.5" fill="#A1A1AA">PRIVADO · ACTIVO</text>
 
-    <rect x="394" y="12" width="166" height="20" rx="10" fill="#161616" stroke="#292929" stroke-width="1" />
-    <text x="477" y="25" text-anchor="middle" class="mono" font-size="9" font-weight="500" fill="#B4B4B4" letter-spacing="0.6">PRIVADO · ACTIVO</text>
+      <rect x="612" y="18" width="176" height="6" rx="3" fill="#1A1A20" />
+      <rect x="612" y="18" width="150" height="6" rx="3" fill="#34D17C" opacity="0.82" class="bar-fill d5" />
+      <text x="836" y="25" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F4F4F6">85%</text>
+    </g>
 
-    <rect x="582" y="19" width="164" height="6" rx="3" fill="#1F1F1F" />
-    <rect x="582" y="19" width="139.4" height="6" rx="3" fill="url(#bar-fill)" />
-    <text x="800" y="26" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#F2F2F2">85%</text>
-  </g>
+    <!-- Project 6: y=464 -->
+    <g transform="translate(0, 464)">
+      <rect x="28" y="0" width="824" height="42" rx="9" fill="#111115" stroke="#202026" stroke-width="1" />
+      <rect x="36" y="11" width="2.5" height="20" rx="1.25" fill="#1F8A52" />
+      <text x="48" y="18" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Ene</text>
+      <text x="48" y="33" class="mono" font-size="9.5" fill="#71717A">Python · GTK 4 · Kotlin · JavaScript · Telegram</text>
 
-  <!-- Row 6: Ene (80%) -->
-  <g transform="translate(32, 410)">
-    <rect x="0" y="0" width="816" height="44" rx="9" fill="#121212" stroke="#222222" stroke-width="1" />
-    <text x="16" y="18.5" class="sans" font-size="13" font-weight="600" fill="#F2F2F2">Ene</text>
-    <text x="16" y="34" class="sans" font-size="10.5" font-weight="400" fill="#8A8A8A">Python · GTK 4 · Kotlin · JavaScript · Telegram</text>
+      <rect x="424" y="10" width="168" height="22" rx="11" fill="#141418" stroke="#242429" stroke-width="1" />
+      <circle cx="437" cy="21" r="2.8" fill="#34D17C" class="pulse-core" />
+      <text x="446" y="24.5" class="mono" font-size="9" font-weight="500" letter-spacing="0.5" fill="#A1A1AA">PRIVADO · ACTIVO</text>
 
-    <rect x="394" y="12" width="166" height="20" rx="10" fill="#161616" stroke="#292929" stroke-width="1" />
-    <text x="477" y="25" text-anchor="middle" class="mono" font-size="9" font-weight="500" fill="#B4B4B4" letter-spacing="0.6">PRIVADO · ACTIVO</text>
-
-    <rect x="582" y="19" width="164" height="6" rx="3" fill="#1F1F1F" />
-    <rect x="582" y="19" width="131.2" height="6" rx="3" fill="url(#bar-fill)" />
-    <text x="800" y="26" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#F2F2F2">80%</text>
+      <rect x="612" y="18" width="176" height="6" rx="3" fill="#1A1A20" />
+      <rect x="612" y="18" width="141" height="6" rx="3" fill="#34D17C" opacity="0.76" class="bar-fill d6" />
+      <text x="836" y="25" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#F4F4F6">80%</text>
+    </g>
   </g>
 
   <!-- Section Divider -->
-  <line x1="32" y1="472" x2="848" y2="472" stroke="#1E1E1E" stroke-width="1" />
+  <line x1="28" y1="520" x2="852" y2="520" stroke="url(#divider-grad)" stroke-width="1" />
 
-  <!-- Section 2 Header -->
-  <text x="32" y="494" class="mono" font-size="10.5" font-weight="600" fill="#A3A3A3" letter-spacing="1.3">PRÓXIMOS PROYECTOS · EN PLANIFICACIÓN (11)</text>
-  <text x="848" y="494" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#666666" letter-spacing="1">ROADMAP · STACK PLANIFICADO</text>
+  <!-- Row 4: Upcoming Roadmap (11 items + 1 summary tile, y=548 to y=806) -->
+  <g id="roadmap">
+    <text x="28" y="538" class="mono" font-size="10" font-weight="600" letter-spacing="1.1" fill="#A1A1AA">PRÓXIMOS PROYECTOS · ROADMAP EN PLANIFICACIÓN <tspan fill="#71717A">(11)</tspan></text>
+    <text x="852" y="538" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.6" fill="#71717A">BACKLOG TÉCNICO</text>
 
-  <!-- Section 2: 2-Column Grid (col width=401, gap=14, card height=38, row gap=6, stride=44) -->
-  <!-- Left Column (Items 01 - 06) -->
-  <!-- 01 -->
-  <g transform="translate(32, 506)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Inventario y bodega para pymes</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">Django · PostgreSQL · HTMX</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">01</text>
-  </g>
+    <!-- Left Column (01 - 06), x=28, width=406, tile height=38, gap=6 (pitch=44) -->
+    <!-- 01: y=548 -->
+    <g transform="translate(28, 548)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">01</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Inventario y bodega para pymes</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">Django · PostgreSQL · HTMX</text>
+    </g>
 
-  <!-- 02 -->
-  <g transform="translate(32, 550)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">API de boletas y facturación</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">FastAPI · SQLAlchemy · PostgreSQL</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">02</text>
-  </g>
+    <!-- 02: y=592 -->
+    <g transform="translate(28, 592)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">02</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">API de boletas y facturación</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">FastAPI · SQLAlchemy · PostgreSQL</text>
+    </g>
 
-  <!-- 03 -->
-  <g transform="translate(32, 594)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Control de gastos personales</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">Expo · TypeScript · Supabase</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">03</text>
-  </g>
+    <!-- 03: y=636 -->
+    <g transform="translate(28, 636)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">03</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Control de gastos personales</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">Expo · TypeScript · Supabase</text>
+    </g>
 
-  <!-- 04 -->
-  <g transform="translate(32, 638)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Tienda con carrito y Webpay</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">Laravel · MySQL · Webpay</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">04</text>
-  </g>
+    <!-- 04: y=680 -->
+    <g transform="translate(28, 680)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">04</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Tienda con carrito y Webpay</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">Laravel · MySQL · Webpay</text>
+    </g>
 
-  <!-- 05 -->
-  <g transform="translate(32, 682)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Sistema de órdenes de trabajo</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">ASP.NET Core · SQL Server / SP · Angular</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">05</text>
-  </g>
+    <!-- 05: y=724 -->
+    <g transform="translate(28, 724)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">05</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Sistema de órdenes de trabajo</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">ASP.NET Core · SQL Server / SP · Angular</text>
+    </g>
 
-  <!-- 06 -->
-  <g transform="translate(32, 726)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Monitoreo de servidores Linux</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">Go · FastAPI · TimescaleDB · Next.js</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">06</text>
-  </g>
+    <!-- 06: y=768 -->
+    <g transform="translate(28, 768)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">06</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Monitoreo de servidores Linux</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">Go · FastAPI · TimescaleDB · Next.js</text>
+    </g>
 
-  <!-- Right Column (Items 07 - 11 + Roadmap Note) -->
-  <!-- 07 -->
-  <g transform="translate(447, 506)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Monitor de sitios web</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">FastAPI · Playwright · PostgreSQL · Next.js</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">07</text>
-  </g>
+    <!-- Right Column (07 - 11 + Summary Tile), x=446, width=406 -->
+    <!-- 07: y=548 -->
+    <g transform="translate(446, 548)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">07</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Monitor de sitios web</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">FastAPI · Playwright · PostgreSQL · Next.js</text>
+    </g>
 
-  <!-- 08 -->
-  <g transform="translate(447, 550)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Chat de soporte</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">NestJS · Socket.IO · Redis · React</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">08</text>
-  </g>
+    <!-- 08: y=592 -->
+    <g transform="translate(446, 592)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">08</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Chat de soporte</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">NestJS · Socket.IO · Redis · React</text>
+    </g>
 
-  <!-- 09 -->
-  <g transform="translate(447, 594)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Buscador de documentos con IA</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">FastAPI · pgvector · Next.js</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">09</text>
-  </g>
+    <!-- 09: y=636 -->
+    <g transform="translate(446, 636)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">09</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Buscador de documentos con IA</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">FastAPI · pgvector · Next.js</text>
+    </g>
 
-  <!-- 10 -->
-  <g transform="translate(447, 638)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Billetera con transferencias</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">Java · Spring Boot · PostgreSQL / SP</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">10</text>
-  </g>
+    <!-- 10: y=680 -->
+    <g transform="translate(446, 680)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">10</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Billetera con transferencias</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">Java · Spring Boot · PostgreSQL / SP</text>
+    </g>
 
-  <!-- 11 -->
-  <g transform="translate(447, 682)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#111111" stroke="#202020" stroke-width="1" />
-    <circle cx="15" cy="19" r="2.8" fill="#525252" />
-    <text x="27" y="16" class="sans" font-size="11.8" font-weight="600" fill="#E0E0E0">Venta de entradas sin sobreventa</text>
-    <text x="27" y="30.5" class="sans" font-size="10" font-weight="400" fill="#7E7E7E">Java · Spring Boot · PostgreSQL / SP · Redis</text>
-    <text x="387" y="22.5" text-anchor="end" class="mono" font-size="9.5" font-weight="500" fill="#4A4A4A">11</text>
-  </g>
+    <!-- 11: y=724 -->
+    <g transform="translate(446, 724)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#0E0E11" stroke="#242429" stroke-width="1" />
+      <circle cx="14" cy="19" r="3" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="2 1.5" />
+      <text x="25" y="16" class="mono" font-size="9.5" font-weight="600" fill="#71717A">11</text>
+      <text x="45" y="16" class="sans" font-size="11.5" font-weight="600" fill="#F4F4F6">Venta de entradas sin sobreventa</text>
+      <text x="45" y="30" class="mono" font-size="9" fill="#71717A">Java · Spring Boot · PostgreSQL / SP · Redis</text>
+    </g>
 
-  <!-- Roadmap Symmetry Slot -->
-  <g transform="translate(447, 726)">
-    <rect x="0" y="0" width="401" height="38" rx="8" fill="#0F0F0F" stroke="#242424" stroke-width="1" stroke-dasharray="4 4" />
-    <text x="200.5" y="22.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#636363" letter-spacing="0.8">ROADMAP EN CURSO · ALCANCE DEFINIDO</text>
+    <!-- Balanced Summary Tile: y=768 -->
+    <g transform="translate(446, 768)">
+      <rect x="0" y="0" width="406" height="38" rx="8" fill="#141418" stroke="#2E2E35" stroke-width="1" stroke-dasharray="4 3" />
+      <rect x="12" y="10" width="38" height="18" rx="9" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.28" stroke-width="1" />
+      <text x="31" y="22" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#34D17C">11/11</text>
+      <text x="60" y="16.5" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#F4F4F6">ARQUITECTURA Y ALCANCE DEFINIDOS</text>
+      <text x="60" y="29.5" class="mono" font-size="8.5" fill="#71717A">Stack, modelo de datos y casos de uso listos para desarrollo</text>
+    </g>
   </g>
 </svg>

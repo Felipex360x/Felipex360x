@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="245" viewBox="0 0 880 245" role="img" aria-label="Arquitectura Técnica — Stack Principal de Felipe Acuña">
+  <defs>
+    <clipPath id="outer-clip">
+      <rect x="1" y="1" width="878" height="243" rx="15.5" />
+    </clipPath>
+
+    <radialGradient id="ambient-emerald" cx="50%" cy="0%" r="62%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.12" />
+      <stop offset="45%" stop-color="#34D17C" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#34D17C" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="top-edge-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#242429" stop-opacity="0" />
+      <stop offset="30%" stop-color="#2E2E35" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#34D17C" stop-opacity="0.35" />
+      <stop offset="70%" stop-color="#2E2E35" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#242429" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="header-divider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2E2E35" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#242429" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#242429" stop-opacity="0.15" />
+    </linearGradient>
+
+    <linearGradient id="panel-surface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121216" />
+      <stop offset="28%" stop-color="#0E0E11" />
+      <stop offset="100%" stop-color="#0E0E11" />
+    </linearGradient>
+
+    <pattern id="micro-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#18181D" />
+    </pattern>
+
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .pill-neutral {
+        fill: #141418;
+        stroke: #242429;
+        stroke-width: 1;
+      }
+      .pill-accent {
+        fill: rgba(52, 209, 124, 0.12);
+        stroke: rgba(52, 209, 124, 0.28);
+        stroke-width: 1;
+      }
+      .pill-text {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 500;
+        fill: #F4F4F6;
+      }
+      .pill-text-accent {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 600;
+        fill: #34D17C;
+      }
+      .col-title {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10.5px;
+        font-weight: 600;
+        fill: #A1A1AA;
+        letter-spacing: 1px;
+      }
+      .col-count {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 9.5px;
+        font-weight: 500;
+        fill: #71717A;
+      }
+
+      @keyframes emeraldPulse {
+        0%, 100% { opacity: 0.25; transform: scale(1); }
+        50% { opacity: 0.65; transform: scale(1.35); }
+      }
+      @keyframes ambientBreath {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes barReveal {
+        0% { transform: scaleX(0); opacity: 0.2; }
+        100% { transform: scaleX(1); opacity: 1; }
+      }
+
+      .pulse-halo {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: emeraldPulse 3.8s ease-in-out infinite;
+      }
+      .ambient-wash {
+        animation: ambientBreath 6s ease-in-out infinite;
+      }
+      .accent-bar {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: barReveal 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .delay-1 { animation-delay: 0.08s; }
+      .delay-2 { animation-delay: 0.22s; }
+      .delay-3 { animation-delay: 0.36s; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-halo, .ambient-wash, .accent-bar {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Card Base -->
+  <rect x="0.5" y="0.5" width="879" height="244" rx="16" fill="#09090B" stroke="#242429" stroke-width="1" />
+
+  <!-- Subtle Grid Texture & Overhead Ambient Lighting -->
+  <g clip-path="url(#outer-clip)">
+    <rect x="0" y="0" width="880" height="245" fill="url(#micro-grid)" />
+    <rect x="0" y="0" width="880" height="245" fill="url(#ambient-emerald)" class="ambient-wash" />
+    <rect x="120" y="0.5" width="640" height="1" fill="url(#top-edge-sheen)" />
+  </g>
+
+  <!-- Header Bar -->
+  <g>
+    <circle cx="30" cy="24" r="6" fill="#34D17C" class="pulse-halo" />
+    <circle cx="30" cy="24" r="3" fill="#34D17C" />
+    <text x="43" y="28" class="mono" font-size="11" font-weight="600" fill="#F4F4F6" letter-spacing="1.2">ARQUITECTURA TÉCNICA · STACK PRINCIPAL</text>
+    <text x="856" y="28" text-anchor="end" class="mono" font-size="10.5" font-weight="500" fill="#71717A" letter-spacing="1.1">FULL-STACK · DATOS · LINUX</text>
+    <line x1="24" y1="43" x2="856" y2="43" stroke="url(#header-divider)" stroke-width="1" />
+  </g>
+
+  <!-- Column 1: BACKEND & DATOS -->
+  <g transform="translate(24, 56)">
+    <rect x="0" y="0" width="268" height="171" rx="12" fill="url(#panel-surface)" stroke="#202026" stroke-width="1" />
+    <rect x="16" y="14" width="28" height="2.5" rx="1.25" fill="#34D17C" class="accent-bar delay-1" />
+    <text x="16" y="34" class="col-title">BACKEND &amp; DATOS</text>
+    <text x="252" y="34" text-anchor="end" class="col-count">09</text>
+    <line x1="16" y1="44" x2="252" y2="44" stroke="#1C1C22" stroke-width="1" />
+
+    <!-- Row 1: Java, Spring Boot, Python -->
+    <g>
+      <rect x="16" y="56" width="52" height="26" rx="13" class="pill-neutral" />
+      <text x="42" y="72.5" text-anchor="middle" class="pill-text">Java</text>
+
+      <rect x="75" y="56" width="102" height="26" rx="13" class="pill-accent" />
+      <text x="126" y="72.5" text-anchor="middle" class="pill-text-accent">Spring Boot</text>
+
+      <rect x="184" y="56" width="66" height="26" rx="13" class="pill-neutral" />
+      <text x="217" y="72.5" text-anchor="middle" class="pill-text">Python</text>
+    </g>
+
+    <!-- Row 2: FastAPI, Node.js, PostgreSQL -->
+    <g>
+      <rect x="16" y="91" width="68" height="26" rx="13" class="pill-neutral" />
+      <text x="50" y="107.5" text-anchor="middle" class="pill-text">FastAPI</text>
+
+      <rect x="90" y="91" width="68" height="26" rx="13" class="pill-neutral" />
+      <text x="124" y="107.5" text-anchor="middle" class="pill-text">Node.js</text>
+
+      <rect x="164" y="91" width="88" height="26" rx="13" class="pill-accent" />
+      <text x="208" y="107.5" text-anchor="middle" class="pill-text-accent">PostgreSQL</text>
+    </g>
+
+    <!-- Row 3: SQL / SP, MySQL, Supabase -->
+    <g>
+      <rect x="16" y="126" width="78" height="26" rx="13" class="pill-neutral" />
+      <text x="55" y="142.5" text-anchor="middle" class="pill-text">SQL / SP</text>
+
+      <rect x="101" y="126" width="60" height="26" rx="13" class="pill-neutral" />
+      <text x="131" y="142.5" text-anchor="middle" class="pill-text">MySQL</text>
+
+      <rect x="168" y="126" width="80" height="26" rx="13" class="pill-neutral" />
+      <text x="208" y="142.5" text-anchor="middle" class="pill-text">Supabase</text>
+    </g>
+  </g>
+
+  <!-- Column 2: FRONTEND & MÓVIL -->
+  <g transform="translate(306, 56)">
+    <rect x="0" y="0" width="268" height="171" rx="12" fill="url(#panel-surface)" stroke="#202026" stroke-width="1" />
+    <rect x="16" y="14" width="28" height="2.5" rx="1.25" fill="#34D17C" class="accent-bar delay-2" />
+    <text x="16" y="34" class="col-title">FRONTEND &amp; MÓVIL</text>
+    <text x="252" y="34" text-anchor="end" class="col-count">08</text>
+    <line x1="16" y1="44" x2="252" y2="44" stroke="#1C1C22" stroke-width="1" />
+
+    <!-- Row 1: React, Next.js, TypeScript -->
+    <g>
+      <rect x="16" y="56" width="58" height="26" rx="13" class="pill-accent" />
+      <text x="45" y="72.5" text-anchor="middle" class="pill-text-accent">React</text>
+
+      <rect x="81" y="56" width="72" height="26" rx="13" class="pill-neutral" />
+      <text x="117" y="72.5" text-anchor="middle" class="pill-text">Next.js</text>
+
+      <rect x="160" y="56" width="92" height="26" rx="13" class="pill-accent" />
+      <text x="206" y="72.5" text-anchor="middle" class="pill-text-accent">TypeScript</text>
+    </g>
+
+    <!-- Row 2: JavaScript, Tailwind CSS -->
+    <g>
+      <rect x="16" y="91" width="94" height="26" rx="13" class="pill-neutral" />
+      <text x="63" y="107.5" text-anchor="middle" class="pill-text">JavaScript</text>
+
+      <rect x="117" y="91" width="108" height="26" rx="13" class="pill-neutral" />
+      <text x="171" y="107.5" text-anchor="middle" class="pill-text">Tailwind CSS</text>
+    </g>
+
+    <!-- Row 3: HTML5 / CSS, Kotlin, GTK 4 -->
+    <g>
+      <rect x="16" y="126" width="100" height="26" rx="13" class="pill-neutral" />
+      <text x="66" y="142.5" text-anchor="middle" class="pill-text">HTML5 / CSS</text>
+
+      <rect x="123" y="126" width="64" height="26" rx="13" class="pill-neutral" />
+      <text x="155" y="142.5" text-anchor="middle" class="pill-text">Kotlin</text>
+
+      <rect x="194" y="126" width="58" height="26" rx="13" class="pill-neutral" />
+      <text x="223" y="142.5" text-anchor="middle" class="pill-text">GTK 4</text>
+    </g>
+  </g>
+
+  <!-- Column 3: INFRA & HERRAMIENTAS -->
+  <g transform="translate(588, 56)">
+    <rect x="0" y="0" width="268" height="171" rx="12" fill="url(#panel-surface)" stroke="#202026" stroke-width="1" />
+    <rect x="16" y="14" width="28" height="2.5" rx="1.25" fill="#34D17C" class="accent-bar delay-3" />
+    <text x="16" y="34" class="col-title">INFRA &amp; HERRAMIENTAS</text>
+    <text x="252" y="34" text-anchor="end" class="col-count">09</text>
+    <line x1="16" y1="44" x2="252" y2="44" stroke="#1C1C22" stroke-width="1" />
+
+    <!-- Row 1: Linux, Red Hat, Docker -->
+    <g>
+      <rect x="16" y="56" width="60" height="26" rx="13" class="pill-accent" />
+      <text x="46" y="72.5" text-anchor="middle" class="pill-text-accent">Linux</text>
+
+      <rect x="83" y="56" width="74" height="26" rx="13" class="pill-neutral" />
+      <text x="120" y="72.5" text-anchor="middle" class="pill-text">Red Hat</text>
+
+      <rect x="164" y="56" width="68" height="26" rx="13" class="pill-accent" />
+      <text x="198" y="72.5" text-anchor="middle" class="pill-text-accent">Docker</text>
+    </g>
+
+    <!-- Row 2: Git, GitHub Actions, Vercel -->
+    <g>
+      <rect x="16" y="91" width="46" height="26" rx="13" class="pill-neutral" />
+      <text x="39" y="107.5" text-anchor="middle" class="pill-text">Git</text>
+
+      <rect x="68" y="91" width="116" height="26" rx="13" class="pill-neutral" />
+      <text x="126" y="107.5" text-anchor="middle" class="pill-text">GitHub Actions</text>
+
+      <rect x="190" y="91" width="62" height="26" rx="13" class="pill-neutral" />
+      <text x="221" y="107.5" text-anchor="middle" class="pill-text">Vercel</text>
+    </g>
+
+    <!-- Row 3: Maven, Vite, Webpay -->
+    <g>
+      <rect x="16" y="126" width="62" height="26" rx="13" class="pill-neutral" />
+      <text x="47" y="142.5" text-anchor="middle" class="pill-text">Maven</text>
+
+      <rect x="85" y="126" width="54" height="26" rx="13" class="pill-neutral" />
+      <text x="112" y="142.5" text-anchor="middle" class="pill-text">Vite</text>
+
+      <rect x="146" y="126" width="68" height="26" rx="13" class="pill-neutral" />
+      <text x="180" y="142.5" text-anchor="middle" class="pill-text">Webpay</text>
+    </g>
+  </g>
+</svg>

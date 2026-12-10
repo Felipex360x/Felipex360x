@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img" aria-labelledby="craft-title craft-desc">
+  <title id="craft-title">Forma de trabajo: de la idea a producción</title>
+  <desc id="craft-desc">Proceso de trabajo end-to-end en cuatro etapas: Analizar el problema, Datos, SP y API, Interfaz a medida, y Calidad y entrega.</desc>
+
+  <defs>
+    <linearGradient id="outer-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#0E0E11"/>
+    </linearGradient>
+
+    <radialGradient id="ambient-wash" cx="50%" cy="0%" r="65%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#34D17C" stop-opacity="0.11"/>
+      <stop offset="45%" stop-color="#34D17C" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#34D17C" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="top-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E2E35" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#2E2E35" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#34D17C" stop-opacity="0.45"/>
+      <stop offset="80%" stop-color="#2E2E35" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2E2E35" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="divider-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E2E35"/>
+      <stop offset="55%" stop-color="#242429"/>
+      <stop offset="100%" stop-color="#242429" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <linearGradient id="step-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#0E0E11"/>
+    </linearGradient>
+
+    <clipPath id="outer-clip">
+      <rect x="0.5" y="0.5" width="879" height="189" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    @keyframes emeraldPulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes haloBreath {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.45; }
+    }
+
+    @keyframes flowDash {
+      0% { stroke-dashoffset: 16; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    .live-dot {
+      animation: emeraldPulse 3.8s ease-in-out infinite;
+    }
+
+    .step-accent {
+      animation: emeraldPulse 3.8s ease-in-out infinite;
+    }
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 0.65s; }
+    .s3 { animation-delay: 1.3s; }
+    .s4 { animation-delay: 1.95s; }
+
+    .conn-line {
+      stroke-dasharray: 4 4;
+      animation: flowDash 3.6s linear infinite;
+    }
+
+    .conn-dot {
+      animation: emeraldPulse 3.8s ease-in-out infinite;
+    }
+    .conn-halo {
+      animation: haloBreath 3.8s ease-in-out infinite;
+    }
+    .c1 { animation-delay: 0.35s; }
+    .c2 { animation-delay: 1.0s; }
+    .c3 { animation-delay: 1.65s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .live-dot, .step-accent, .conn-line, .conn-dot, .conn-halo {
+        animation: none;
+        opacity: 1;
+      }
+      .conn-halo {
+        opacity: 0.28;
+      }
+    }
+  </style>
+
+  <!-- Canvas backing & main architectural card -->
+  <rect x="0" y="0" width="880" height="190" rx="14" fill="#09090B"/>
+  <g clip-path="url(#outer-clip)">
+    <rect x="0.5" y="0.5" width="879" height="189" rx="14" fill="url(#outer-bg)"/>
+    <rect x="0.5" y="0.5" width="879" height="110" fill="url(#ambient-wash)"/>
+    <!-- Subtle architectural grid hairlines -->
+    <g stroke="#242429" stroke-width="1" opacity="0.24">
+      <line x1="224" y1="48" x2="224" y2="189"/>
+      <line x1="440" y1="48" x2="440" y2="189"/>
+      <line x1="656" y1="48" x2="656" y2="189"/>
+    </g>
+    <!-- Top-lit emerald edge highlight -->
+    <rect x="24" y="0.5" width="832" height="1" fill="url(#top-edge)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="189" rx="14" fill="none" stroke="#242429" stroke-width="1"/>
+
+  <!-- Header -->
+  <circle cx="23" cy="25" r="3" fill="#34D17C" class="live-dot"/>
+  <circle cx="23" cy="25" r="6" fill="none" stroke="#34D17C" stroke-width="1" class="conn-halo"/>
+  <text x="36" y="28.5" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1">
+    <tspan fill="#F4F4F6">FORMA DE TRABAJO</tspan><tspan fill="#71717A"> · DE LA IDEA A PRODUCCIÓN</tspan>
+  </text>
+
+  <!-- Top-right END-TO-END pill -->
+  <rect x="774" y="14" width="90" height="22" rx="11" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="819" y="28.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.1" fill="#34D17C">END-TO-END</text>
+
+  <!-- Header hairline divider -->
+  <line x1="16" y1="47" x2="864" y2="47" stroke="url(#divider-grad)" stroke-width="1"/>
+
+  <!-- Emerald connectors between step cards (aligned at y=84 with step badges) -->
+  <!-- Connector 1 -> 2 (x: 216..232) -->
+  <g>
+    <line x1="216" y1="84" x2="232" y2="84" stroke="#2E2E35" stroke-width="1"/>
+    <line x1="216" y1="84" x2="232" y2="84" stroke="#34D17C" stroke-width="1.25" class="conn-line"/>
+    <circle cx="224" cy="84" r="5" fill="none" stroke="#34D17C" stroke-width="1" class="conn-halo c1"/>
+    <circle cx="224" cy="84" r="2.2" fill="#34D17C" class="conn-dot c1"/>
+  </g>
+
+  <!-- Connector 2 -> 3 (x: 432..448) -->
+  <g>
+    <line x1="432" y1="84" x2="448" y2="84" stroke="#2E2E35" stroke-width="1"/>
+    <line x1="432" y1="84" x2="448" y2="84" stroke="#34D17C" stroke-width="1.25" class="conn-line"/>
+    <circle cx="440" cy="84" r="5" fill="none" stroke="#34D17C" stroke-width="1" class="conn-halo c2"/>
+    <circle cx="440" cy="84" r="2.2" fill="#34D17C" class="conn-dot c2"/>
+  </g>
+
+  <!-- Connector 3 -> 4 (x: 648..664) -->
+  <g>
+    <line x1="648" y1="84" x2="664" y2="84" stroke="#2E2E35" stroke-width="1"/>
+    <line x1="648" y1="84" x2="664" y2="84" stroke="#34D17C" stroke-width="1.25" class="conn-line"/>
+    <circle cx="656" cy="84" r="5" fill="none" stroke="#34D17C" stroke-width="1" class="conn-halo c3"/>
+    <circle cx="656" cy="84" r="2.2" fill="#34D17C" class="conn-dot c3"/>
+  </g>
+
+  <!-- Step 01 -->
+  <g>
+    <rect x="16" y="62" width="200" height="110" rx="10" fill="url(#step-bg)" stroke="#242429" stroke-width="1"/>
+    <rect x="30" y="62" width="30" height="1.5" rx="0.75" fill="#34D17C" class="step-accent s1"/>
+    <rect x="30" y="74" width="30" height="20" rx="5" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="45" y="87.5" text-anchor="middle" class="mono step-accent s1" font-size="10.5" font-weight="700" fill="#34D17C">01</text>
+    <circle cx="200" cy="84" r="2" fill="#34D17C" class="step-accent s1"/>
+    <text x="30" y="114" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Analizar el problema</text>
+    <text x="30" y="134" class="sans" font-size="9.6" fill="#A1A1AA">
+      <tspan x="30" dy="0">Entender el dominio y definir</tspan>
+      <tspan x="30" dy="15">la solución antes de programar.</tspan>
+    </text>
+  </g>
+
+  <!-- Step 02 -->
+  <g>
+    <rect x="232" y="62" width="200" height="110" rx="10" fill="url(#step-bg)" stroke="#242429" stroke-width="1"/>
+    <rect x="246" y="62" width="30" height="1.5" rx="0.75" fill="#34D17C" class="step-accent s2"/>
+    <rect x="246" y="74" width="30" height="20" rx="5" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="261" y="87.5" text-anchor="middle" class="mono step-accent s2" font-size="10.5" font-weight="700" fill="#34D17C">02</text>
+    <circle cx="416" cy="84" r="2" fill="#34D17C" class="step-accent s2"/>
+    <text x="246" y="114" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Datos, SP y API</text>
+    <text x="246" y="134" class="sans" font-size="9.6" fill="#A1A1AA">
+      <tspan x="246" dy="0">Modelado relacional, procedimientos</tspan>
+      <tspan x="246" dy="15">almacenados y contratos limpios.</tspan>
+    </text>
+  </g>
+
+  <!-- Step 03 -->
+  <g>
+    <rect x="448" y="62" width="200" height="110" rx="10" fill="url(#step-bg)" stroke="#242429" stroke-width="1"/>
+    <rect x="462" y="62" width="30" height="1.5" rx="0.75" fill="#34D17C" class="step-accent s3"/>
+    <rect x="462" y="74" width="30" height="20" rx="5" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="477" y="87.5" text-anchor="middle" class="mono step-accent s3" font-size="10.5" font-weight="700" fill="#34D17C">03</text>
+    <circle cx="632" cy="84" r="2" fill="#34D17C" class="step-accent s3"/>
+    <text x="462" y="114" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Interfaz a medida</text>
+    <text x="462" y="134" class="sans" font-size="9.6" fill="#A1A1AA">
+      <tspan x="462" dy="0">Pantallas claras, rápidas y sin</tspan>
+      <tspan x="462" dy="15">fricción para el usuario final.</tspan>
+    </text>
+  </g>
+
+  <!-- Step 04 -->
+  <g>
+    <rect x="664" y="62" width="200" height="110" rx="10" fill="url(#step-bg)" stroke="#242429" stroke-width="1"/>
+    <rect x="678" y="62" width="30" height="1.5" rx="0.75" fill="#34D17C" class="step-accent s4"/>
+    <rect x="678" y="74" width="30" height="20" rx="5" fill="rgba(52,209,124,0.12)" stroke="#34D17C" stroke-opacity="0.30" stroke-width="1"/>
+    <text x="693" y="87.5" text-anchor="middle" class="mono step-accent s4" font-size="10.5" font-weight="700" fill="#34D17C">04</text>
+    <circle cx="848" cy="84" r="2" fill="#34D17C" class="step-accent s4"/>
+    <text x="678" y="114" class="sans" font-size="12.5" font-weight="600" fill="#F4F4F6">Calidad y entrega</text>
+    <text x="678" y="134" class="sans" font-size="9.6" fill="#A1A1AA">
+      <tspan x="678" dy="0">Validación, seguridad, permisos y</tspan>
+      <tspan x="678" dy="15">pruebas en escritorio y móvil.</tspan>
+    </text>
+  </g>
+</svg>
