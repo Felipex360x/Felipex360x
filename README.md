@@ -30,7 +30,7 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 | **Control de gastos personales** | App móvil | Registro de gastos e ingresos con resúmenes por categoría y modo sin conexión. | Expo, TypeScript, Supabase |
 | **Tienda con carrito y Webpay** | E-commerce | Catálogo, carrito, control de stock, pago con Webpay y panel de pedidos. | Laravel, MySQL, Webpay |
 | **Sistema de órdenes de trabajo** | Aplicación empresarial | Órdenes de un servicio técnico con lógica de negocio en procedimientos almacenados. | ASP.NET Core, SQL Server / SP, Angular |
-| **Monitoreo de servidores Linux** | DevOps | Agente que mide cada servidor y proceso, e indica qué recurso está al límite. | Go, FastAPI, TimescaleDB, Next.js |
+| **Monitoreo de servidores Linux** | DevOps · Seguridad | Agente en Rust que monitorea recursos, procesos y logs en tiempo real (`journald`, SSH, Nginx) con alertas a Telegram. | Rust, FastAPI, TimescaleDB, Next.js |
 | **Monitor de sitios web** | Monitoreo web | Revisa cualquier URL: disponibilidad, velocidad, certificado SSL, cambios y precios. | FastAPI, Playwright, PostgreSQL, Next.js |
 | **Chat de soporte** | Tiempo real | Chat entre clientes y agentes con salas, presencia e historial. | NestJS, Socket.IO, Redis, React |
 | **Buscador de documentos con IA** | IA · RAG | Preguntas en lenguaje natural sobre documentos, con citas al texto original. | FastAPI, pgvector, Next.js |
@@ -45,7 +45,7 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 
 ### Backend y Bases de Datos
 
-[![Backend y Bases de Datos](https://skillicons.dev/icons?i=java,spring,python,nodejs,postgres,mysql,supabase&theme=dark)](https://skillicons.dev)
+[![Backend y Bases de Datos](https://skillicons.dev/icons?i=java,spring,python,rust,nodejs,postgres,mysql,supabase&theme=dark)](https://skillicons.dev)
 
 ### Frontend y Móvil
 
