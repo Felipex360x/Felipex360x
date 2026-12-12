@@ -7,7 +7,7 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 
 ---
 
-## Trabajando actualmente
+## Proyectos en trabajo
 
 | Proyecto | Estado | Descripción | Stack |
 | :--- | :--- | :--- | :--- |
