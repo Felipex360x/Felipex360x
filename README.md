@@ -7,6 +7,15 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 
 ---
 
+## Trabajando actualmente
+
+| Proyecto | Estado | Descripción | Stack |
+| :--- | :--- | :--- | :--- |
+| **Opus Cloud** | Privado · En desarrollo | Reproductor personal de música en streaming (Android y escritorio) conectado a Google Drive vía Cloudflare Workers, con modo offline, playlists, carátulas, Canvas y ecualizador. | TypeScript, Expo, Electron, Cloudflare Workers, Python |
+| **Monitoreo de servidores Linux** | Privado · En desarrollo | Agente liviano en Rust que monitorea recursos, procesos y logs del sistema en tiempo real (`journald`, SSH, Nginx) con alertas inmediatas vía Telegram. | Rust, FastAPI, TimescaleDB, Next.js, Telegram |
+
+---
+
 ## Proyectos
 
 | Proyecto | Estado | Descripción | Stack |
@@ -21,7 +30,7 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 > Varios proyectos se mantienen en repositorios privados por ser desarrollos a medida o de uso interno. Si deseas revisar arquitectura, código o coordinar una demo, escríbeme a [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/).
 
 <details>
-<summary>Próximos proyectos en planificación (11)</summary>
+<summary>Próximos proyectos en planificación (10)</summary>
 
 | Proyecto | Categoría | Descripción | Stack planificado |
 | :--- | :--- | :--- | :--- |
@@ -30,7 +39,6 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 | **Control de gastos personales** | App móvil | Registro de gastos e ingresos con resúmenes por categoría y modo sin conexión. | Expo, TypeScript, Supabase |
 | **Tienda con carrito y Webpay** | E-commerce | Catálogo, carrito, control de stock, pago con Webpay y panel de pedidos. | Laravel, MySQL, Webpay |
 | **Sistema de órdenes de trabajo** | Aplicación empresarial | Órdenes de un servicio técnico con lógica de negocio en procedimientos almacenados. | ASP.NET Core, SQL Server / SP, Angular |
-| **Monitoreo de servidores Linux** | DevOps · Seguridad | Agente en Rust que monitorea recursos, procesos y logs en tiempo real (`journald`, SSH, Nginx) con alertas a Telegram. | Rust, FastAPI, TimescaleDB, Next.js |
 | **Monitor de sitios web** | Monitoreo web | Revisa cualquier URL: disponibilidad, velocidad, certificado SSL, cambios y precios. | FastAPI, Playwright, PostgreSQL, Next.js |
 | **Chat de soporte** | Tiempo real | Chat entre clientes y agentes con salas, presencia e historial. | NestJS, Socket.IO, Redis, React |
 | **Buscador de documentos con IA** | IA · RAG | Preguntas en lenguaje natural sobre documentos, con citas al texto original. | FastAPI, pgvector, Next.js |
