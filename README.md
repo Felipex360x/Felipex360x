@@ -21,8 +21,8 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 | Proyecto | Estado | Descripción | Stack |
 | :--- | :--- | :--- | :--- |
 | **[Agendamiento de Citas](https://github.com/Felipex360x/Agendamiento-Cita-Main)** | Público · 100% | Proyecto de título (Duoc UC). Sistema web completo para agendar citas, con cuentas de clientes, pagos y correos automáticos. | Java, Spring Boot, React, MySQL, Docker |
-| **[PizzaMetrics](https://pizzametrics.vercel.app)** | Privado · 95% | Punto de venta para pizzería con catálogo, registro y resumen de ventas, control de stock de masa y acceso con PIN. | Next.js, React, TypeScript, Tailwind CSS, Supabase |
-| **[Portafolio de Dibujos](https://portafolio-de-dibujos.vercel.app)** | Privado · 95% | Galería web de ilustraciones estilo años 2000 con visor de obras, sistema de comisiones, panel admin con 2FA y backend en Supabase. | HTML, CSS, JavaScript, Supabase, Vercel |
+| **PizzaMetrics** | Privado · 95% | Punto de venta para pizzería con catálogo, registro y resumen de ventas, control de stock de masa y acceso con PIN. | Next.js, React, TypeScript, Tailwind CSS, Supabase |
+| **Portafolio de Dibujos** | Privado · 95% | Galería web de ilustraciones estilo años 2000 con visor de obras, sistema de comisiones, panel admin con 2FA y backend en Supabase. | HTML, CSS, JavaScript, Supabase, Vercel |
 | **Arriendo de Cabañas** | Privado · 90% | Sistema multi-empresa de reservas con tarifas por temporada, disponibilidad, pagos con Webpay y sincronización iCal (Airbnb y Booking). | Java, Spring Boot, React, MySQL, Webpay |
 | **Dashboard IA** | Privado · 85% | Panel privado para consultar el consumo registrado de Claude Code y Codex CLI, con historial, límites y costos estimados. | Next.js, TypeScript, PostgreSQL |
 | **Ene** | Privado · 80% | Asistente personal con IA y centro de control para Linux (GTK 4 y Libadwaita), conectado a Telegram, PWA móvil, archivos y Google Workspace. | Python, GTK 4, Kotlin, JavaScript, Telegram |
