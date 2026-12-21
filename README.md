@@ -30,7 +30,7 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 | **Dashboard IA** | Privado · 85% | Panel privado para consultar el consumo registrado de Claude Code y Codex CLI, con historial, límites y costos estimados. | Next.js, TypeScript, PostgreSQL |
 | **Ene** | Privado · 80% | Asistente personal con IA y centro de control para Linux (GTK 4 y Libadwaita), conectado a Telegram, PWA móvil, archivos y Google Workspace. | Python, GTK 4, Kotlin, JavaScript, Telegram |
 | **[Biblioteca de arquitecturas](https://github.com/Felipex360x/biblioteca)** | Público · En desarrollo | Diez arquitecturas de software explicadas con diagramas, con un primer proyecto de ejemplo (monolítica). | Markdown, Mermaid |
-| **[Skills para IA](https://github.com/Felipex360x/skill-mias)** | Público · En desarrollo | Colección de skills para Claude Code: seguridad, testing, documentación, rendimiento y migraciones. | Markdown, Claude Code |
+| **Skills para IA** | Público · En desarrollo | Colección de skills para Claude Code: seguridad, testing, documentación, rendimiento y migraciones. | Markdown, Claude Code |
 | **Telegram Envío** | Privado · 100% | App de escritorio minimalista para Linux que envía archivos a un bot de Telegram. | Python, Tkinter |
 
 > Varios proyectos se mantienen en repositorios privados por ser desarrollos a medida o de uso interno. Si deseas revisar arquitectura, código o coordinar una demo, escríbeme a [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/).
