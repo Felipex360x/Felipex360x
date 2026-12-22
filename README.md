@@ -1,28 +1,26 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Hola, soy Felipe Acuña. Construyo sistemas que ordenan datos. Desarrollador Full-Stack · Ingeniería en Informática, Duoc UC"></p>
+<img src="assets/hero.svg" width="100%" alt="Felipe Acuña · Desarrollador Full-Stack · Ingeniería en Informática, Duoc UC. Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.">
 
-<p align="center">
-<a href="mailto:acunafelipe272@gmail.com"><img src="assets/btn-correo.svg" width="160" alt="Escríbeme"></a>
-<a href="https://portafolio-felipe-acuna.vercel.app"><img src="assets/btn-portafolio.svg" width="160" alt="Portafolio"></a>
-<a href="https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/"><img src="assets/btn-linkedin.svg" width="160" alt="LinkedIn"></a>
-</p>
+[Portafolio](https://portafolio-felipe-acuna.vercel.app) · [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/) · [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com)
 
-<p align="center"><img src="assets/h-destacados.svg" width="100%" alt="Proyectos destacados"></p>
+<img src="assets/h-trabajando.svg" width="100%" alt="Proyectos en trabajo">
 
-<p align="center"><img src="assets/inventario.svg" width="100%" alt="Inventario y bodega para pymes (Privado · 90%): Productos, bodegas y movimientos de stock con kardex, órdenes de compra, traslados entre bodegas, lotes con salida FEFO, roles y reportes PDF/Excel. Stack: Django, PostgreSQL, HTMX, Docker"></p>
-<p align="center"><img src="assets/cabanas.svg" width="100%" alt="Arriendo de Cabañas (Privado · 90%): Sistema multi-empresa de reservas con tarifas por temporada, disponibilidad, pagos con Webpay y sincronización iCal (Airbnb y Booking). Stack: Java, Spring Boot, React, MySQL, Webpay"></p>
-<p align="center"><a href="https://github.com/Felipex360x/Agendamiento-Cita-Main"><img src="assets/citas.svg" width="100%" alt="Agendamiento de Citas (Público · 100%): Proyecto de título (Duoc UC). Sistema web completo para agendar citas, con cuentas de clientes, pagos y correos automáticos. Stack: Java, Spring Boot, React, MySQL, Docker"></a></p>
-<p align="center"><img src="assets/ene.svg" width="100%" alt="Ene (Privado · 80%): Asistente personal con IA y centro de control para Linux (GTK 4 y Libadwaita), conectado a Telegram, PWA móvil, archivos y Google Workspace. Stack: Python, GTK 4, Kotlin, JavaScript, Telegram"></p>
+| Proyecto | Estado | Descripción | Stack |
+| :--- | :--- | :--- | :--- |
+| **Opus Cloud** | Privado · En desarrollo | Reproductor personal de música en streaming (Android y escritorio) conectado a Google Drive vía Cloudflare Workers, con modo offline, playlists, carátulas, Canvas y ecualizador. | TypeScript, Expo, Electron, Cloudflare Workers, Python |
+| **Monitoreo de servidores Linux** | Privado · En desarrollo | Agente liviano en Rust que monitorea recursos, procesos y logs del sistema en tiempo real (`journald`, SSH, Nginx) con alertas inmediatas vía Telegram. | Rust, FastAPI, TimescaleDB, Next.js, Telegram |
 
-<p align="center"><img src="assets/h-mas.svg" width="100%" alt="Más cosas que he construido"></p>
+<img src="assets/h-destacados.svg" width="100%" alt="Proyectos">
 
-<p align="center">
-<img src="assets/dashboard-ia.svg" width="49.5%" alt="Dashboard IA (Privado · 85%): Panel privado para consultar el consumo registrado de Claude Code y Codex CLI, con historial, límites y costos estimados. Stack: Next.js, TypeScript, PostgreSQL"><img src="assets/ruleta.svg" width="49.5%" alt="Ruleta de dibujo (Privado · 90%): Ruleta de personajes para decidir qué dibujar, con cuentas y galería privada de cada artista. Stack: Next.js, TypeScript, Supabase"><img src="assets/telegram-envio.svg" width="49.5%" alt="Telegram Envío (Privado · 100%): App de escritorio minimalista para Linux que envía archivos a un bot de Telegram. Stack: Python, Tkinter"><a href="https://github.com/Felipex360x/biblioteca"><img src="assets/biblioteca.svg" width="49.5%" alt="Biblioteca de arquitecturas (Público · En desarrollo): Diez arquitecturas de software explicadas con diagramas, con un primer proyecto de ejemplo (monolítica). Stack: Markdown, Mermaid"></a>
-</p>
-
-<p align="center"><img src="assets/h-trabajando.svg" width="100%" alt="En lo que estoy trabajando"></p>
-
-<p align="center"><img src="assets/opus-cloud.svg" width="100%" alt="Opus Cloud (Privado · En desarrollo): Reproductor personal de música en streaming (Android y escritorio) conectado a Google Drive vía Cloudflare Workers, con modo offline, playlists, carátulas, Canvas y ecualizador. Stack: TypeScript, Expo, Electron, Cloudflare Workers, Python"></p>
-<p align="center"><img src="assets/monitoreo.svg" width="100%" alt="Monitoreo de servidores Linux (Privado · En desarrollo): Agente liviano en Rust que monitorea recursos, procesos y logs del sistema en tiempo real (journald, SSH, Nginx) con alertas inmediatas vía Telegram. Stack: Rust, FastAPI, TimescaleDB, Next.js, Telegram"></p>
+| Proyecto | Estado | Descripción | Stack |
+| :--- | :--- | :--- | :--- |
+| **[Agendamiento de Citas](https://github.com/Felipex360x/Agendamiento-Cita-Main)** | Público · 100% | Proyecto de título (Duoc UC). Sistema web completo para agendar citas, con cuentas de clientes, pagos y correos automáticos. | Java, Spring Boot, React, MySQL, Docker |
+| **Inventario y bodega para pymes** | Privado · 90% | Productos, bodegas y movimientos de stock con kardex, órdenes de compra, traslados entre bodegas, lotes con salida FEFO, roles y reportes PDF/Excel. | Django, PostgreSQL, HTMX, Docker |
+| **Arriendo de Cabañas** | Privado · 90% | Sistema multi-empresa de reservas con tarifas por temporada, disponibilidad, pagos con Webpay y sincronización iCal (Airbnb y Booking). | Java, Spring Boot, React, MySQL, Webpay |
+| **Ruleta de dibujo** | Privado · 90% | Ruleta de personajes para decidir qué dibujar, con cuentas y galería privada de cada artista. | Next.js, TypeScript, Supabase |
+| **Dashboard IA** | Privado · 85% | Panel privado para consultar el consumo registrado de Claude Code y Codex CLI, con historial, límites y costos estimados. | Next.js, TypeScript, PostgreSQL |
+| **Ene** | Privado · 80% | Asistente personal con IA y centro de control para Linux (GTK 4 y Libadwaita), conectado a Telegram, PWA móvil, archivos y Google Workspace. | Python, GTK 4, Kotlin, JavaScript, Telegram |
+| **[Biblioteca de arquitecturas](https://github.com/Felipex360x/biblioteca)** | Público · En desarrollo | Diez arquitecturas de software explicadas con diagramas, con un primer proyecto de ejemplo (monolítica). | Markdown, Mermaid |
+| **Telegram Envío** | Privado · 100% | App de escritorio minimalista para Linux que envía archivos a un bot de Telegram. | Python, Tkinter |
 
 > Varios proyectos se mantienen en repositorios privados por ser desarrollos a medida o de uso interno. Si deseas revisar arquitectura, código o coordinar una demo, escríbeme a [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/).
 
@@ -43,20 +41,29 @@
 
 </details>
 
-<p align="center"><img src="assets/h-tech.svg" width="100%" alt="Tecnologías y herramientas"></p>
+<img src="assets/h-tech.svg" width="100%" alt="Tecnologías y Herramientas">
 
-<p align="center"><img src="assets/tech.svg" width="100%" alt="Backend: Java, Spring, Python, Django, C#, .NET, Rust, Node.js. Bases de datos: PostgreSQL, MySQL, SQLite, Supabase. Frontend y móvil: TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS, Kotlin. Infraestructura y herramientas: Linux, Docker, Git, GitHub Actions, Cloudflare, Vercel, Maven, Vite"></p>
+### Backend y Bases de Datos
 
-<p align="center"><img src="assets/h-cert.svg" width="100%" alt="Certificaciones"></p>
+[![Backend y Bases de Datos](https://skillicons.dev/icons?i=java,spring,python,django,cs,dotnet,rust,nodejs,postgres,mysql,sqlite,supabase&theme=dark)](https://skillicons.dev)
 
-<p align="center"><img src="assets/certificados.svg" width="100%" alt="Red Hat System Administration I: Red Hat · RH124 - RHA, ver. 9.3. Red Hat System Administration II: Red Hat · RH134 - RHA, ver. 9.3. Introduction to Cybersecurity: Cisco. Python Essentials 1: Cisco"></p>
+### Frontend y Móvil
 
-<p align="center"><a href="https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/">Ver insignias verificadas en LinkedIn ↗</a></p>
+[![Frontend y Móvil](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,kotlin&theme=dark)](https://skillicons.dev)
 
-<p align="center"><a href="mailto:acunafelipe272@gmail.com"><img src="assets/contacto.svg" width="100%" alt="¿Conversamos? acunafelipe272@gmail.com"></a></p>
+### Infraestructura, Cloud y Herramientas
 
-<p align="center">
-<a href="mailto:acunafelipe272@gmail.com"><img src="assets/btn-correo.svg" width="160" alt="Escríbeme"></a>
-<a href="https://portafolio-felipe-acuna.vercel.app"><img src="assets/btn-portafolio.svg" width="160" alt="Portafolio"></a>
-<a href="https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/"><img src="assets/btn-linkedin.svg" width="160" alt="LinkedIn"></a>
-</p>
+[![Infraestructura, Cloud y Herramientas](https://skillicons.dev/icons?i=linux,docker,git,githubactions,cloudflare,vercel,maven,vite&theme=dark)](https://skillicons.dev)
+
+<img src="assets/h-cert.svg" width="100%" alt="Certificaciones">
+
+- **Red Hat System Administration II (RH134 - RHA)** — Red Hat (Ver. 9.3)
+- **Red Hat System Administration I (RH124 - RHA)** — Red Hat (Ver. 9.3)
+- **Introduction to Cybersecurity** — Cisco
+- **Python Essentials 1** — Cisco
+
+Ver insignias verificadas en [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/).
+
+<img src="assets/h-contacto.svg" width="100%" alt="Contacto">
+
+¿Tienes un proyecto o idea en mente? Puedes encontrarme en mi [Portafolio](https://portafolio-felipe-acuna.vercel.app), [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/) o escribirme a [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com).
