@@ -1,4 +1,7 @@
-<img src="assets/hero.svg" width="100%" alt="Felipe Acuña · Desarrollador Full-Stack · Ingeniería en Informática, Duoc UC. Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.">
+# Felipe Acuña
+
+**Desarrollador Full-Stack** · Ingeniería en Informática, Duoc UC  
+Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 
 [Portafolio](https://portafolio-felipe-acuna.vercel.app) · [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/) · [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com)
 
