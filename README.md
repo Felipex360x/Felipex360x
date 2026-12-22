@@ -21,10 +21,7 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 | Proyecto | Estado | Descripción | Stack |
 | :--- | :--- | :--- | :--- |
 | **[Agendamiento de Citas](https://github.com/Felipex360x/Agendamiento-Cita-Main)** | Público · 100% | Proyecto de título (Duoc UC). Sistema web completo para agendar citas, con cuentas de clientes, pagos y correos automáticos. | Java, Spring Boot, React, MySQL, Docker |
-| **PizzaMetrics** | Privado · 95% | Punto de venta para pizzería con catálogo, registro y resumen de ventas, control de stock de masa y acceso con PIN. | Next.js, React, TypeScript, Tailwind CSS, Supabase |
 | **Inventario y bodega para pymes** | Privado · 90% | Productos, bodegas y movimientos de stock con kardex, órdenes de compra, traslados entre bodegas, lotes con salida FEFO, roles y reportes PDF/Excel. | Django, PostgreSQL, HTMX, Docker |
-| **Kiosco de pedidos para pizzería** | Privado · 90% | Autoatención en tableta táctil: el cliente arma su pedido y se imprime la comanda en cocina; incluye panel de administración y respaldos. | C#, ASP.NET Core, React, TypeScript, SQLite |
-| **Portafolio de Dibujos** | Privado · 95% | Galería web de ilustraciones estilo años 2000 con visor de obras, sistema de comisiones, panel admin con 2FA y backend en Supabase. | HTML, CSS, JavaScript, Supabase, Vercel |
 | **Arriendo de Cabañas** | Privado · 90% | Sistema multi-empresa de reservas con tarifas por temporada, disponibilidad, pagos con Webpay y sincronización iCal (Airbnb y Booking). | Java, Spring Boot, React, MySQL, Webpay |
 | **Ruleta de dibujo** | Privado · 90% | Ruleta de personajes para decidir qué dibujar, con cuentas y galería privada de cada artista. | Next.js, TypeScript, Supabase |
 | **Dashboard IA** | Privado · 85% | Panel privado para consultar el consumo registrado de Claude Code y Codex CLI, con historial, límites y costos estimados. | Next.js, TypeScript, PostgreSQL |
