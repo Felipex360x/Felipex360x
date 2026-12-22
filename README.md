@@ -5,12 +5,16 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 
 [Portafolio](https://portafolio-felipe-acuna.vercel.app) · [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/) · [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com)
 
+---
+
 ## Proyectos en trabajo
 
 | Proyecto | Estado | Descripción | Stack |
 | :--- | :--- | :--- | :--- |
 | **Opus Cloud** | Privado · En desarrollo | Reproductor personal de música en streaming (Android y escritorio) conectado a Google Drive vía Cloudflare Workers, con modo offline, playlists, carátulas, Canvas y ecualizador. | TypeScript, Expo, Electron, Cloudflare Workers, Python |
 | **Monitoreo de servidores Linux** | Privado · En desarrollo | Agente liviano en Rust que monitorea recursos, procesos y logs del sistema en tiempo real (`journald`, SSH, Nginx) con alertas inmediatas vía Telegram. | Rust, FastAPI, TimescaleDB, Next.js, Telegram |
+
+---
 
 ## Proyectos
 
@@ -44,6 +48,8 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 
 </details>
 
+---
+
 ## Tecnologías y Herramientas
 
 ### Backend y Bases de Datos
@@ -58,6 +64,8 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 
 [![Infraestructura, Cloud y Herramientas](https://skillicons.dev/icons?i=linux,docker,git,githubactions,cloudflare,vercel,maven,vite&theme=dark)](https://skillicons.dev)
 
+---
+
 ## Certificaciones
 
 - **Red Hat System Administration II (RH134 - RHA)** — Red Hat (Ver. 9.3)
@@ -66,6 +74,8 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 - **Python Essentials 1** — Cisco
 
 Ver insignias verificadas en [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/).
+
+---
 
 ## Contacto
 
