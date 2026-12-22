@@ -1,34 +1,32 @@
-# Felipe Acuña
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Felipe Acuña, desarrollador Full-Stack. Ingeniería en Informática, Duoc UC">
+</p>
 
-**Desarrollador Full-Stack** · Ingeniería en Informática, Duoc UC  
-Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
+<p align="center">
+  <a href="https://portafolio-felipe-acuna.vercel.app"><img src="assets/btn-portafolio.svg" alt="Portafolio"></a>
+  <a href="https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:acunafelipe272@gmail.com"><img src="assets/btn-correo.svg" alt="acunafelipe272@gmail.com"></a>
+</p>
 
-[Portafolio](https://portafolio-felipe-acuna.vercel.app) · [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/) · [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com)
+## En lo que estoy trabajando
 
----
+<p align="center">
+  <img src="assets/opus-cloud.svg" width="49%" alt="Opus Cloud (Privado · En desarrollo): Reproductor personal de música en streaming (Android y escritorio) conectado a Google Drive vía Cloudflare Workers, con modo offline, playlists, carátulas, Canvas y ecualizador.">
+  <img src="assets/monitoreo-de-servidores-linux.svg" width="49%" alt="Monitoreo de servidores Linux (Privado · En desarrollo): Agente liviano en Rust que monitorea recursos, procesos y logs del sistema en tiempo real (journald, SSH, Nginx) con alertas inmediatas vía Telegram.">
+</p>
 
-## Proyectos en trabajo
+## Proyectos destacados
 
-| Proyecto | Estado | Descripción | Stack |
-| :--- | :--- | :--- | :--- |
-| **Opus Cloud** | Privado · En desarrollo | Reproductor personal de música en streaming (Android y escritorio) conectado a Google Drive vía Cloudflare Workers, con modo offline, playlists, carátulas, Canvas y ecualizador. | TypeScript, Expo, Electron, Cloudflare Workers, Python |
-| **Monitoreo de servidores Linux** | Privado · En desarrollo | Agente liviano en Rust que monitorea recursos, procesos y logs del sistema en tiempo real (`journald`, SSH, Nginx) con alertas inmediatas vía Telegram. | Rust, FastAPI, TimescaleDB, Next.js, Telegram |
-
----
-
-## Proyectos
-
-| Proyecto | Estado | Descripción | Stack |
-| :--- | :--- | :--- | :--- |
-| **[Agendamiento de Citas](https://github.com/Felipex360x/Agendamiento-Cita-Main)** | Público · 100% | Proyecto de título (Duoc UC). Sistema web completo para agendar citas, con cuentas de clientes, pagos y correos automáticos. | Java, Spring Boot, React, MySQL, Docker |
-| **Inventario y bodega para pymes** | Privado · 90% | Productos, bodegas y movimientos de stock con kardex, órdenes de compra, traslados entre bodegas, lotes con salida FEFO, roles y reportes PDF/Excel. | Django, PostgreSQL, HTMX, Docker |
-| **Arriendo de Cabañas** | Privado · 90% | Sistema multi-empresa de reservas con tarifas por temporada, disponibilidad, pagos con Webpay y sincronización iCal (Airbnb y Booking). | Java, Spring Boot, React, MySQL, Webpay |
-| **Ruleta de dibujo** | Privado · 90% | Ruleta de personajes para decidir qué dibujar, con cuentas y galería privada de cada artista. | Next.js, TypeScript, Supabase |
-| **Dashboard IA** | Privado · 85% | Panel privado para consultar el consumo registrado de Claude Code y Codex CLI, con historial, límites y costos estimados. | Next.js, TypeScript, PostgreSQL |
-| **Ene** | Privado · 80% | Asistente personal con IA y centro de control para Linux (GTK 4 y Libadwaita), conectado a Telegram, PWA móvil, archivos y Google Workspace. | Python, GTK 4, Kotlin, JavaScript, Telegram |
-| **[Biblioteca de arquitecturas](https://github.com/Felipex360x/biblioteca)** | Público · En desarrollo | Diez arquitecturas de software explicadas con diagramas, con un primer proyecto de ejemplo (monolítica). | Markdown, Mermaid |
-| **Skills para IA** | Público · En desarrollo | Colección de skills para Claude Code: seguridad, testing, documentación, rendimiento y migraciones. | Markdown, Claude Code |
-| **Telegram Envío** | Privado · 100% | App de escritorio minimalista para Linux que envía archivos a un bot de Telegram. | Python, Tkinter |
+<p align="center">
+  <a href="https://github.com/Felipex360x/Agendamiento-Cita-Main"><img src="assets/agendamiento-de-citas.svg" width="49%" alt="Agendamiento de Citas (Público · 100%): Proyecto de título (Duoc UC). Sistema web completo para agendar citas, con cuentas de clientes, pagos y correos automáticos."></a>
+  <img src="assets/inventario-y-bodega-para-pymes.svg" width="49%" alt="Inventario y bodega para pymes (Privado · 90%): Productos, bodegas y movimientos de stock con kardex, órdenes de compra, traslados entre bodegas, lotes con salida FEFO, roles y reportes PDF/Excel.">
+  <img src="assets/arriendo-de-cabanas.svg" width="49%" alt="Arriendo de Cabañas (Privado · 90%): Sistema multi-empresa de reservas con tarifas por temporada, disponibilidad, pagos con Webpay y sincronización iCal (Airbnb y Booking).">
+  <img src="assets/ruleta-de-dibujo.svg" width="49%" alt="Ruleta de dibujo (Privado · 90%): Ruleta de personajes para decidir qué dibujar, con cuentas y galería privada de cada artista.">
+  <img src="assets/dashboard-ia.svg" width="49%" alt="Dashboard IA (Privado · 85%): Panel privado para consultar el consumo registrado de Claude Code y Codex CLI, con historial, límites y costos estimados.">
+  <img src="assets/ene.svg" width="49%" alt="Ene (Privado · 80%): Asistente personal con IA y centro de control para Linux (GTK 4 y Libadwaita), conectado a Telegram, PWA móvil, archivos y Google Workspace.">
+  <a href="https://github.com/Felipex360x/biblioteca"><img src="assets/biblioteca-de-arquitecturas.svg" width="49%" alt="Biblioteca de arquitecturas (Público · En desarrollo): Diez arquitecturas de software explicadas con diagramas, con un primer proyecto de ejemplo (monolítica)."></a>
+  <img src="assets/telegram-envio.svg" width="49%" alt="Telegram Envío (Privado · 100%): App de escritorio minimalista para Linux que envía archivos a un bot de Telegram.">
+</p>
 
 > Varios proyectos se mantienen en repositorios privados por ser desarrollos a medida o de uso interno. Si deseas revisar arquitectura, código o coordinar una demo, escríbeme a [acunafelipe272@gmail.com](mailto:acunafelipe272@gmail.com) o por [LinkedIn](https://www.linkedin.com/in/felipe-acu%C3%B1a-a36073251/).
 
