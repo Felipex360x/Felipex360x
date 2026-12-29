@@ -13,6 +13,8 @@ Del modelado SQL y APIs robustas a interfaces diseñadas al detalle.
 | :--- | :--- | :--- | :--- |
 | **Opus Cloud** | Privado · En desarrollo | Reproductor personal de música en streaming (Android y escritorio) conectado a Google Drive vía Cloudflare Workers, con modo offline, playlists, carátulas, Canvas y ecualizador. | TypeScript, Expo, Electron, Cloudflare Workers, Python |
 | **Monitoreo de servidores Linux** | Privado · En desarrollo | Agente liviano en Rust que monitorea recursos, procesos y logs del sistema en tiempo real (`journald`, SSH, Nginx) con alertas inmediatas vía Telegram. | Rust, FastAPI, TimescaleDB, Next.js, Telegram |
+| **Byul Studio · Agendamiento** | Privado · En desarrollo | Sistema de reservas para Byul Studio: agenda en línea, pagos con Webpay, correos y panel de administración de citas, servicios y disponibilidad. | Java, Spring Boot, React, MySQL, Webpay, Docker |
+| **Byul Studio · Publicador de grupos** | Privado · En desarrollo | App de escritorio para Windows que deja el mensaje y las fotos listos en cada grupo de Facebook de una lista; la publicación se revisa y confirma a mano. | Python, Tkinter, Playwright |
 
 ---
 
